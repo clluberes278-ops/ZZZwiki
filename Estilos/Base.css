@@ -29,7 +29,7 @@ body {
 
 [data-bs-theme="dark"] .bg-light {
     background-color: var(--zzz-bg-elevated) !important;
-    color: #f8f9fa !important;
+    color: var(--zzz-text) !important;
 }
 
 [data-bs-theme="dark"] .bg-light * {
@@ -37,8 +37,8 @@ body {
 }
 
 #agenteModal .modal-content {
-    background-color: #ffffff !important;
-    color: #000000 !important;
+    background-color: var(--zzz-bg-elevated) !important;
+    color: var(--zzz-text) !important;
 }
 
 #agenteModal .nav-tabs .nav-link {
@@ -53,18 +53,15 @@ body {
     border-color: rgba(0, 0, 0, 0.15) !important;
 }
 
-html[data-bs-theme="dark"] .modal .nav-link {
+html[data-bs-theme="dark"] #agenteModal .nav-tabs .nav-link {
     color: #f8f9fa !important;
-}
-
-html[data-bs-theme="dark"] .modal .nav-link.active,
-html[data-bs-theme="dark"] .modal .nav-link.show {
-    color: #ffffff !important;
-    background-color: rgba(248, 249, 250, 0.08) !important;
     border-color: rgba(248, 249, 250, 0.15) !important;
 }
 
-html[data-bs-theme="dark"] .modal .nav-tabs .nav-link {
+html[data-bs-theme="dark"] #agenteModal .nav-tabs .nav-link.active,
+html[data-bs-theme="dark"] #agenteModal .nav-tabs .nav-link.show {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.08) !important;
     border-color: rgba(248, 249, 250, 0.15) !important;
 }
 

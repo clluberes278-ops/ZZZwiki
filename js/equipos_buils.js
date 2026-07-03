@@ -54,26 +54,26 @@ const BD_Builds = {
 
     "Ellen": {
         buildPremium: {
-            wengine: { nombre: "Deep Sea Visitor", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_11.png" },
+            wengine: { nombre: "Deep Sea Visitor", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Deep-Sea-Visitor.webp" },
             altWengines: [
-                { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_01.png" },
-                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" }
+                { nombre: "The Brimstone", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-S-Rank-The-Brimstone.webp" },
+                { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" }
             ],
             discSet: [
-                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ice_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitPolarMetal_S.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitWoodpeckerElectro_S.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Hielo", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Perforación"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" },
             altWengines: [
-                { nombre: "[Lunar] Noviluna", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_B_01.png" }
+                { nombre: "Street Superstar", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Street-Superstar.webp" }
             ],
             discSet: [
-                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ice_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitPolarMetal_S.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitWoodpeckerElectro_S.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Hielo", 4: "Prob. Crítico" },
             substats: ["ATQ%", "Prob. Crítico", "Daño Crítico"]
@@ -102,24 +102,24 @@ const BD_Builds = {
 
     "Zhu Yuan": {
         buildPremium: {
-            wengine: { nombre: "Riot Suppressor Mark VI", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_12.png" },
+            wengine: { nombre: "Riot Suppressor Mark VI", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-S-Rank-Riot-Suppressor-Mark-VI-1.webp" },
             altWengines: [
-                { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_01.png" },
-                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" }
+                { nombre: "The Brimstone", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-S-Rank-The-Brimstone.webp" },
+                { nombre: "Starlight Engine", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Starlight-Engine.webp" }
             ],
             discSet: [
-                { nombre: "Chaotic Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Chaotic Metal", piezas: 4, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Chaos-Metal.webp" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitWoodpeckerElectro_S.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Éter", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Starlight-Engine.webp" },
             altWengines: [],
             discSet: [
-                { nombre: "Chaotic Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Chaotic Metal", piezas: 4, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Chaos-Metal.webp" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitWoodpeckerElectro_S.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Éter", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
@@ -148,26 +148,26 @@ const BD_Builds = {
 
     "Jane Doe": {
         buildPremium: {
-            wengine: { nombre: "Sharpened Stinger", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_13.png" },
+            wengine: { nombre: "Sharpened Stinger", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/08/ZZZ-Asset-Icon-Portrait-Round-Agent-S-Rank-5-Star-Sharpened-Stinger-01.webp" },
             altWengines: [
-                { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
-                { nombre: "Roaring Ride", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_09.png" }
+                { nombre: "Weeping Gemini", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Weeping-Gemini.webp" },
+                { nombre: "Roaring Ride", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Roaring-Ride.webp" }
             ],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://techwiser.com/wp-content/uploads/2025/08/Drive_Disc_Fanged_Metal_S.webp" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zenless-builds.com/wp-content/uploads/freedom-blues.webp" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño Físico / ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Weeping-Gemini.webp" },
             altWengines: [
-                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_10.png" }
+                { nombre: "Rainforest Gourmet", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Street-Rainforest-Gourmet.webp" }
             ],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://techwiser.com/wp-content/uploads/2025/08/Drive_Disc_Fanged_Metal_S.webp" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zenless-builds.com/wp-content/uploads/freedom-blues.webp" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -196,14 +196,14 @@ const BD_Builds = {
 
     "Ukinami Yuzuha": {
                 buildPremium: {
-            wengine: { nombre: "Metanukimorphosis", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_14.png" },
+            wengine: { nombre: "Metanukimorphosis", imagen: "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/07/16/98205622/2a47f6fd4b15e1897adb1bdc3bfbf136_6999958053631540169.png" },
             altWengines: [
-                { nombre: "Weeping Cradle", imagen: "https://mintparm.jp/zenlesszonezero/wp-content/uploads/2024/09/Weeping-Cradle.webp" },
+                { nombre: "Weeping Cradle", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1211.png" },
                 { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" }
             ],
             discSet: [
-                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" }
+                { nombre: "Freedom Blues", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Freedom-Blues-1.webp" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://olimg.3dmgame.com/uploads/images/raiders/2024/0702/1719898621374.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Maestría de Anomalía"]
@@ -212,8 +212,8 @@ const BD_Builds = {
             wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" }
+                { nombre: "Freedom Blues", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Freedom-Blues-1.webp" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://olimg.3dmgame.com/uploads/images/raiders/2024/0702/1719898621374.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Maestría de Anomalía"]
@@ -243,23 +243,23 @@ const BD_Builds = {
 
     "Promeia": {
         buildPremium: {
-            wengine: { nombre: "Frostfall Sickle", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_15.png" },
+            wengine: { nombre: "Frostfall Sickle", imagen: "https://cdn.gachabase.net/zzz/assets/a89f378b68ac92a832dc6e07e799f1cd.png" },
             altWengines: [
-                { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" }
+                { nombre: "Weeping Gemini", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Weeping-Gemini.webp" }
             ],
             discSet: [
-                { nombre: "Notes From the Chained", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ice_02.png" },
-                { nombre: "Phaethon's Melody", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_02.png" }
+                { nombre: "Notes From the Chained", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33834-item_icon.webp" },
+                { nombre: "Phaethon's Melody", piezas: 2, imagen: "https://tse3.mm.bing.net/th/id/OIP.QpWg0ZFp6560j-jNxVTE_wAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño de Hielo / ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Weeping-Gemini.webp" },
             altWengines: [],
             discSet: [
-                { nombre: "Notes From the Chained", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ice_02.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Notes From the Chained", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33834-item_icon.webp" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Freedom-Blues-1.webp" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -288,23 +288,23 @@ const BD_Builds = {
 
     "Zhao": {
         buildPremium: {
-            wengine: { nombre: "Half-Sugar Bunny", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_16.png" },
+            wengine: { nombre: "Half-Sugar Bunny", imagen: "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/01/13/98205622/aed19b317aadc31b114c01bdc0d893f8_5040453299701902872.png" },
             altWengines: [
-                { nombre: "Original Transmorpher", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_12.png" }
+                { nombre: "Original Transmorpher", imagen: "https://www.topuplive.com/upload/Weapon_A_Common_07.webp" }
             ],
             discSet: [
                 { nombre: "Astral Voice", piezas: 4, imagen: "https://techwiser.com/wp-content/uploads/2025/06/1-25.webp" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" }
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.senpailife.com/wp-content/uploads/2023/11/ZZZ-Asset-Icon-Drive-Disc-Swing-Jazz.webp" }
             ],
             mainStats: { 6: "Vida%", 5: "Vida%", 4: "Vida%" },
             substats: ["Vida%", "Vida Plana", "Regen. de Energía"]
         },
         buildF2P: {
-            wengine: { nombre: "Original Transmorpher", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_12.png" },
+            wengine: { nombre: "Original Transmorpher", imagen: "https://www.topuplive.com/upload/Weapon_A_Common_07.webp" },
             altWengines: [],
             discSet: [
                 { nombre: "Astral Voice", piezas: 4, imagen: "https://techwiser.com/wp-content/uploads/2025/06/1-25.webp" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" }
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.senpailife.com/wp-content/uploads/2023/11/ZZZ-Asset-Icon-Drive-Disc-Swing-Jazz.webp" }
             ],
             mainStats: { 6: "Vida%", 5: "Vida%", 4: "Vida%" },
             substats: ["Vida%", "Vida Plana"]
@@ -333,24 +333,24 @@ const BD_Builds = {
 
     "Dialyn": {
         buildPremium: {
-            wengine: { nombre: "Yesterday Calls", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_17.png" },
+            wengine: { nombre: "Yesterday Calls", imagen: "https://genshinlab.com/wp-content/uploads/Yesterday-Calls.webp" },
             altWengines: [
-                { nombre: "Hellfire Gears", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_04.png" },
-                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" }
+                { nombre: "Hellfire Gears", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Hellfire-Gears.webp" },
+                { nombre: "Precious Fossilized Core", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Precious-Fossilized-Core.webp" }
             ],
             discSet: [
-                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_02.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33242-item_icon.webp" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Woodpecker-Electro.webp" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "Impacto", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" },
+            wengine: { nombre: "Precious Fossilized Core", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Precious-Fossilized-Core.webp" },
             altWengines: [],
             discSet: [
-                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_02.png" },
-                { nombre: "Shockstar Disco", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" }
+                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33242-item_icon.webp" },
+                { nombre: "Shockstar Disco", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Shockstar-Disco.webp" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "Impacto" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
@@ -379,24 +379,24 @@ const BD_Builds = {
 
     "Ye Shunguang": {
         buildPremium: {
-            wengine: { nombre: "Cloudcleave Radiance", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_18.png" },
+            wengine: { nombre: "Cloudcleave Radiance", imagen: "https://genshinlab.com/wp-content/uploads/Cloudcleave-Radiance.webp" },
             altWengines: [
-                { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_01.png" },
-                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" }
+                { nombre: "The Brimstone", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-S-Rank-The-Brimstone.webp" },
+                { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" }
             ],
             discSet: [
-                { nombre: "White Water Ballad", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_02.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "White Water Ballad", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33526-item_icon.webp" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Woodpecker-Electro.webp" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Físico", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Perforación"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" },
             altWengines: [],
             discSet: [
-                { nombre: "Puffer Electro", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_02.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Puffer Electro", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Puffer-Electro.webp" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Woodpecker-Electro.webp" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Físico", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "ATQ%", "Daño Crítico"]
@@ -425,23 +425,23 @@ const BD_Builds = {
 
     "Yixuan": {
         buildPremium: {
-            wengine: { nombre: "Qingming Birdcage", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_19.png" },
+            wengine: { nombre: "Qingming Birdcage", imagen: "https://sunderarmor.com/ZZZ/Engine/qingming_birdcage.png" },
             altWengines: [
-                { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_13.png" }
+                { nombre: "Puzzle Sphere", imagen: "https://www.u7buy.com/blog/wp-content/uploads/puzzle-sphere.webp" }
             ],
             discSet: [
-                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_HP_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33144-item_icon.webp" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Woodpecker-Electro.webp" }
             ],
             mainStats: { 6: "Vida%", 5: "Vida%", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "Vida%", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_13.png" },
+            wengine: { nombre: "Puzzle Sphere", imagen: "https://www.u7buy.com/blog/wp-content/uploads/puzzle-sphere.webp" },
             altWengines: [],
             discSet: [
-                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_HP_01.png" },
-                { nombre: "Branch & Blade Song", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_03.png" }
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33144-item_icon.webp" },
+                { nombre: "Branch & Blade Song", piezas: 2, imagen: "https://tse1.mm.bing.net/th/id/OIP.w74A8Kfefe6vkhfKPKjkKgAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" }
             ],
             mainStats: { 6: "Vida%", 5: "Vida%", 4: "Prob. Crítico" },
             substats: ["Vida%", "Prob. Crítico", "Daño Crítico"]
@@ -780,7 +780,7 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Avocaboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_01.png" }
+                bangboo: { nombre: "Avocaboo", imagen: "https://th.bing.com/th/id/R.c86fc72859dac08d7afaa1d187c7279d?rik=W3URFY6Ds35S6Q&riu=http%3a%2f%2fzzz.gg%2f_ipx%2fh_400%26q_70%2fimages%2fBangbooGarageRole03.png&ehk=GPLQ86q9MVl0dmqD9Yd9pgokGeUyNhI3OYPguIkiimA%3d&risl=&pid=ImgRaw&r=0" }
             },
             {
                 nombre: "Equipo Premium de Nekomata",
@@ -789,30 +789,30 @@ const BD_Builds = {
                     { id: "Dialyn", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Bangvolver", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_06.png" }
+                bangboo: { nombre: "Bangvolver", imagen: "https://upload-bbs.miyoushe.com/upload/2024/07/22/362180328/381b6eeef7652f258e9bd5e9b90bd14e_5111638132070431066.png?x-oss-process=image/resize,s_600/quality,q_80/auto-orient,0/interlace,1/format,png" }
             }
         ]
     },
 
     "Anby": {
         buildPremium: {
-            wengine: { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" },
+            wengine: { nombre: "The Restrained", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/The-Restrained.webp" },
             altWengines: [
-                { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_04.png" }
+                { nombre: "Demara Battery Mark II", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Demara-Battery-Mark-II.webp" }
             ],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Shockstar-Disco.webp" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Thunder-Metal.webp" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "Prob. Crítico" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_04.png" },
+            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Demara-Battery-Mark-II.webp" },
             altWengines: [],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Shockstar-Disco.webp" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Thunder-Metal.webp" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "ATQ%" },
             substats: ["Impacto", "ATQ%"]
@@ -825,7 +825,7 @@ const BD_Builds = {
                     { id: "Billy", rol: "Atacante" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://gd-hbimg.huaban.com/50dd1ba53ecc76131532212600c5dc57f4ad370e21b0b-KJo8xd_fw658webp" }
             },
             {
                 nombre: "Electro Apoyo",
@@ -834,20 +834,20 @@ const BD_Builds = {
                     { id: "Grace", rol: "Anomalo" },
                     { id: "Rina", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://gd-hbimg.huaban.com/50dd1ba53ecc76131532212600c5dc57f4ad370e21b0b-KJo8xd_fw658webp" }
             }
         ]
     },
 
     "Nicole": {
         buildPremium: {
-            wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
+            wengine: { nombre: "The vault", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-The-Vault.webp" },
             altWengines: [
-                { nombre: "Weeping Cradle", imagen: "https://mintparm.jp/zenlesszonezero/wp-content/uploads/2024/09/Weeping-Cradle.webp" }
+                { nombre: "Unfettered Game Ball", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Game-Start.webp" }
             ],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.senpailife.com/wp-content/uploads/2023/11/ZZZ-Asset-Icon-Drive-Disc-Swing-Jazz.webp" },
+                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Chaos-Metal.webp" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía", "Penetración"]
@@ -856,8 +856,8 @@ const BD_Builds = {
             wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.senpailife.com/wp-content/uploads/2023/11/ZZZ-Asset-Icon-Drive-Disc-Swing-Jazz.webp" },
+                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Chaos-Metal.webp" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía"]
@@ -886,23 +886,23 @@ const BD_Builds = {
 
     "Billy": {
         buildPremium: {
-            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_01.png" },
+            wengine: { nombre: "Starlight Engine Replica", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine-Replica.webp" },
             altWengines: [
-                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" }
+                { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" }
             ],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Disk-Drive-Fanged-Metal-1.webp" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Woodpecker-Electro.webp" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Físico", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" },
             altWengines: [],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Disk-Drive-Fanged-Metal-1.webp" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Woodpecker-Electro.webp" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Físico", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "ATQ%", "Daño Crítico"]
