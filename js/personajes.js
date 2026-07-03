@@ -384,11 +384,18 @@ document.addEventListener("DOMContentLoaded", () => {
             if (visible) visibles++;
         });
         actualizarConteo(visibles);
+        mostrarAlertaSiVacio(visibles);
     }
 
     function actualizarConteo(n) {
         const el = document.getElementById("conteo-agentes");
         if (el) el.textContent = n + " agente" + (n !== 1 ? "s" : "");
+    }
+
+    function mostrarAlertaSiVacio(cantidad) {
+        const alerta = document.getElementById("alerta-sin-resultados");
+        if (!alerta) return;
+        alerta.classList.toggle("d-none", cantidad !== 0);
     }
 
     function buscarAgentePorNombre(nombre) {

@@ -23,8 +23,14 @@
 }
 
 body {
+    font-family: 'Rajdhani', sans-serif;
     background-color: var(--zzz-bg);
     color: var(--zzz-text);
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand {
+    font-family: 'Orbitron', sans-serif;
 }
 
 [data-bs-theme="dark"] .bg-light {
@@ -93,9 +99,17 @@ html[data-bs-theme="dark"] #agenteModal .nav-tabs .nav-link.show {
 }
 
 .Cabecera {
-    font-family: 'Arial', sans-serif;
     color: var(--zzz-text);
     background: var(--zzz-accent);
+}
+
+.social-icon {
+    color: var(--zzz-text);
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+.social-icon:hover {
+    color: var(--zzz-accent);
+    transform: translateY(-3px);
 }
 
 .tarjeta-interactiva {
