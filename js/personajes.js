@@ -28,12 +28,12 @@ class Agente {
              data-nombre="${this.nombre}"
              data-atributo="${this.atributo}"
              data-rol="${this.especificacion}">
-            <div class="card h-100 shadow-sm border-${color}">
+            <div class="card h-100 shadow-sm border-0">
                 <img src="${imgSrc}"
                      class="card-img-top"
                      alt="${this.nombre}"
-                     style="height:200px; object-fit:contain;"
-                     onerror="this.src='https://placehold.co/300x200?text=${encodeURIComponent(this.nombre)}'">
+                     style="height:230px; object-fit:contain;"
+                     onerror="this.src='https://placehold.co/300x230?text=${encodeURIComponent(this.nombre)}'">
                 <div class="card-body text-center">
                     <h5 class="card-title">${this.nombre}</h5>
                     <p class="card-text text-muted small">Atributo: ${this.atributo || "?"} | Rol: ${this.especificacion || "?"}</p>
@@ -87,7 +87,7 @@ class Faccion {
 
         return `
         <div class="col">
-            <div class="card h-100 shadow-sm border-${this.color}">
+            <div class="card h-100 shadow-sm border-0">
                 <img src="${this.imagen}"
                      class="card-img-top"
                      alt="${this.nombre}"
@@ -129,7 +129,7 @@ const listaAgentes = [
     new AgenteJugable("Ellen",          "Ellen Joe",              "https://pic.bittopup.com/apiUpload/94bb5b40cb16e7d12f8f91385c475c85.jpg", "Hielo", "Atacante", "«Vamos a terminar aquí. Estoy cansado.» «Un momento, déjame revisar... todavía quedan... ¡dos preguntas!» «...zzz... » «¿Señorita Ellen? ¿Señorita Ellen? Ya se ha dormido...»", ""),
     new AgenteJugable("Lycaon",         "Von Lycaon",             "https://zzz.gg/_ipx/w_1100&q_70/images/IconRole18.png", "Hielo",     "Aturdidor", "Puede resolver cualquier asunto. El más confiable de los asistentes y un apoyo sólido para cualquier equipo. Racional y sabio, un verdadero caballero que no puede tolerar ni una sola mancha. Ofrece lealtad absoluta a quien decida seguir. Aunque exteriormente es sofisticado y racional, su carácter salvaje innato se revelará cuando se enfrente a ciertos peligros.", "", "", ""),
     new AgenteJugable("Rina",           "Alexandrina Sebastiane", "https://zzz.gg/_ipx/w_1100&q_70/images/IconRole22.png", "Electrico", "Auxiliar",  "¿Eres el nuevo maestro? Rina de Victoria Housekeeping, a tu servicio. ¡Oh, cielos, ¿has visto la hora? Acabo de preparar unos bocadillos~ Déjame llevárselos a todos~ ¡Ah! No, no gracias!!! Te—Tenemos otra entrevista después... ¡Nos iremos ahora!", "", "", ""),
-    new AgenteJugable("Corin Wickes",   "Corin Wickes",           "https://zzz.gg/_ipx/w_1100&q_70/images/IconRole09.png", "Fisico",    "Atacante",  "Coletas dobles, un uniforme de sirvienta — (En-nu en-nah, parece una niña dulce.) Una mochila de osito — (¿La mochila probablemente está llena de suministros de limpieza, verdad? ¡Qué profesional!) Un trapeador — ¿Eh? ¿Una aspiradora...? No, esta \"herramienta de limpieza\" que parece tan fuera de lo común parece ser una... motosierra eléctrica? ...¿Una motosierra?! Corin: Disculpe... ¿Es usted quien reservó el servicio de limpieza doméstica con Victoria Housekeeping? Eh... Mi nombre es Corin, Géminis; tipo de sangre Rh negativo...", "", "", ""),
+    new AgenteJugable("Corin",   "Corin Wickes",           "https://zzz.gg/_ipx/w_1100&q_70/images/IconRole09.png", "Fisico",    "Atacante",  "Coletas dobles, un uniforme de sirvienta — (En-nu en-nah, parece una niña dulce.) Una mochila de osito — (¿La mochila probablemente está llena de suministros de limpieza, verdad? ¡Qué profesional!) Un trapeador — ¿Eh? ¿Una aspiradora...? No, esta \"herramienta de limpieza\" que parece tan fuera de lo común parece ser una... motosierra eléctrica? ...¿Una motosierra?! Corin: Disculpe... ¿Es usted quien reservó el servicio de limpieza doméstica con Victoria Housekeeping? Eh... Mi nombre es Corin, Géminis; tipo de sangre Rh negativo...", "", "", ""),
 
     // INDUSTRIAS BELOBOG
     new AgenteJugable("Grace",          "Grace Howards",          "https://zzz.gg/_ipx/w_1100&q_70/images/IconRole20.png", "Electrico", "Anomalo",   "¿Hay algo raro con el audio de tu micrófono? Hmm, es posible que un cabello se haya metido... ¿Te importa si reviso tus partes internas por ti?", "", "", ""),
@@ -179,7 +179,7 @@ const listaAgentes = [
     new AgenteJugable("Ye Shunguang",   "Ye Shunguang",           "https://cdn.donmai.us/original/17/3d/__ye_shunguang_zenless_zone_zero__173d01cbeacb3a3d5c9585fa6107918d.png?download=1", "Fisico",          "Atacante",          'Empuñaré mi espada y romperé cada hilo del destino. Ye Shunguang. Así que eres el nuevo aprendiz de Shifu. Dado que la mayor Fufu es tu hermana mayor, eso me convierte en tu segunda hermana mayor. Entre todos nuestros compañeros discípulos, eres el único que me llama hermana mayor. Si necesitas ayuda, estaré más que feliz de echarte una mano.', "", "", "Ye Shunguang + Yixuan + Ju Fufu"),
     new AgenteJugable("Yixuan",         "Yixuan",                 "https://zzz.gg/_ipx/w_1100&q_70/images/IconRole44.png", "Tinta",          "Ruptura",          'Una vez que entres por estas puertas, deja tus preocupaciones mundanas y formalidades a los pies de la montaña. Yixuan. ¿Quieres aprender a leer presagios celestiales y predecir el clima? Entendido; solo toma estos talismanes dibujados a toda prisa y úsalos según lo necesites. Tómales una foto y ponla como fondo de pantalla. Luego, solo toca la app del clima: te dirá si mañana estará soleado, nublado o lluvioso. Además, mantén tu conexión a la red estable.', "", "", "Yixuan + Pan Yinhui + Ju Fufu"),
     new AgenteJugable("Ju Fufu",        "Ju Fufu",                "https://zzz.gg/_ipx/w_1100&q_70/images/IconRole43.png", "Fuego",     "Aturdidor",          '¡Fieras tigres merodean la Cima Yunkui, donde los héroes justos muestran su poder! Ju Fufu. Dominar técnicas no es fácil; deja que tu querido senior te eche una pata. No hace falta ser tan formal. Y la hierba gatera es totalmente imposible. No soy un gato naranja Thiren y definitivamente tampoco un atigrado. Me devoraré a los pequeños, a los traviesos y a los astutos; ni un hueso quedará, ni un alma que negar.', "", "", "Ju Fufu + Yixuan + Pan Yinhui"),
-    new AgenteJugable("Pan Yinhui",     "Pan Yinhui",             "https://zzz.gg/_ipx/w_1100&q_70/images/IconRole45.png", "Fisico",          "Defensor",          'Incluso las plantas saben alimentarse del suelo y beber el rocío: no hay manera de que podamos entrenar con el estómago vacío. Pan Yinhu. La fibra limpia el aire turbio y la proteína protege el espíritu primitivo. Ser quisquilloso con la comida arruinará tu respiración y hará tu entrenamiento el doble de duro por la mitad de los resultados. He aprendido una nueva técnica que puede ayudar a reducir la pérdida de nutrientes de los ingredientes al cocinar; olvídate de la comida para llevar y ven a ayudarme a probar estos platos.', "", "", "Pan Yinhui + Yixuan + Ju Fufu"),
+    new AgenteJugable("Pan Yinhu",     "Pan Yinhu",             "https://zzz.gg/_ipx/w_1100&q_70/images/IconRole45.png", "Fisico",          "Defensor",          'Incluso las plantas saben alimentarse del suelo y beber el rocío: no hay manera de que podamos entrenar con el estómago vacío. Pan Yinhu. La fibra limpia el aire turbio y la proteína protege el espíritu primitivo. Ser quisquilloso con la comida arruinará tu respiración y hará tu entrenamiento el doble de duro por la mitad de los resultados. He aprendido una nueva técnica que puede ayudar a reducir la pérdida de nutrientes de los ingredientes al cocinar; olvídate de la comida para llevar y ven a ayudarme a probar estos platos.', "", "", "Pan Yinhui + Yixuan + Ju Fufu"),
 
     // ANGELS OF DELUSION
     new AgenteJugable("Nangong Yu",     "Nangong Yu",             "https://tse1.mm.bing.net/th/id/OIP.fApADPn3zvD9nOLWDVj3CgHaK-?rs=1&pid=ImgDetMain&o=7&rm=3", "Eter",      "Aturdidor", "Líder de Angels of Delusion.", "", "", "Nangong Yu + Aria + Sunna"),
