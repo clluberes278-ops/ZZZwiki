@@ -44,8 +44,8 @@ const BD_Builds = {
                 nombre: "Equipo Anómalo de Sunna",
                 miembros: [
                     { id: "Sunna",  rol: "Auxiliar" },
-                    { id: "Aria",   rol: "Anómalo" },
-                    { id: "Yuzuha", rol: "Auxiliar" }
+                    { id: "Aria",   rol: "Anomalo" },
+                    { id: "Ukinami Yuzuha", rol: "Auxiliar" }
                 ],
                 bangboo: { nombre: "Biggest Fan", imagen: "https://static.icy-veins.com/images/zenless-zone-zero/bangboo/biggest-fan.webp" },
             }
@@ -598,7 +598,7 @@ const BD_Builds = {
                 miembros: [
                     { id: "Nangong Yu", rol: "Aturdidor" },
                     { id: "Miyabi", rol: "Anomalo" },
-                    { id: "Yuzuha", rol: "Auxiliar" }
+                    { id: "Ukinami Yuzuha", rol: "Auxiliar" }
                 ],
                 bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
             }
@@ -1102,7 +1102,7 @@ const BD_Builds = {
                 miembros: [
                     { id: "Grace", rol: "Anomalo" },
                     { id: "Nangong Yu", rol: "Aturdidor" },
-                    { id: "Yuzuha", rol: "Auxiliar" }
+                    { id: "Ukinami Yuzuha", rol: "Auxiliar" }
                 ],
                 bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
             }
@@ -1327,7 +1327,7 @@ const BD_Builds = {
                 miembros: [
                     { id: "Yanagi", rol: "Anomalo" },
                     { id: "Nangong Yu", rol: "Aturdidor" },
-                    { id: "Yuzuha", rol: "Auxiliar" }
+                    { id: "Ukinami Yuzuha", rol: "Auxiliar" }
                 ],
                 bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
             }
@@ -1417,7 +1417,7 @@ const BD_Builds = {
                 miembros: [
                     { id: "Miyabi", rol: "Anomalo" },
                     { id: "Burnice", rol: "Anomalo" },
-                    { id: "Yuzuha", rol: "Auxiliar" }
+                    { id: "Ukinami Yuzuha", rol: "Auxiliar" }
                 ],
                 bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
             }

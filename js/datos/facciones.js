@@ -1,0 +1,86 @@
+/* Datos de facciones. "miembros" son nombres mostrados; si coinciden con el nombre de un agente se enlazan a su ficha. */
+const listaFacciones = [
+    new Faccion("fac1", "Cunning Hares", "Sixth Street",
+        "https://tse3.mm.bing.net/th/id/OIP.UZbmdk6X593VnNlHr82BQQAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "info",
+        "Agencia de mensajería liderada por Nicole Demara. Operan en New Eridu aceptando todo tipo de encargos.",
+        ["Nicole Demara", "Anby Demara", "Billy Kid", "Nekomata"]),
+
+    new Faccion("fac2", "Belobog Heavy", "Brant Street",
+        "https://tse3.mm.bing.net/th/id/OIP.CTjfHDBXI5ujYnwS0HR2TAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "danger",
+        "Un gigante de la construcción conocido por su maquinaria pesada y su personal incondicional.",
+        ["Koleda Belobog", "Anton Ivanov", "Ben Bigger", "Grace Howard"]),
+
+    new Faccion("fac3", "Victoria H.K.", "Lumina Square",
+        "https://tse1.mm.bing.net/th/id/OIP.ftqBPgifG9zsTnx-k7EB1gAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "primary",
+        "Ofrecen servicios domésticos de alta gama, aunque sus empleados son guerreros temibles.",
+        ["Von Lycaon", "Ellen Joe", "Alexandrina Sebastiane", "Corin Wickes"]),
+
+    new Faccion("fac4", "Sons of Calydon", "Outer Rim",
+        "https://static.tvtropes.org/pmwiki/pub/images/sons_of_calydon.png",
+        "warning",
+        "Una banda de moteros que domina las rutas comerciales fuera de New Eridu.",
+        ["Caesar King", "Burnice White", "Piper Wheel", "Lucy", "Lighter", "Pulchra"]),
+
+    new Faccion("fac5", "División N.º 6", "Hollow Special Ops",
+        "https://tse1.mm.bing.net/th/id/OIP.x9oUiv9EcCZp7v15z4CQVgAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "primary",
+        "Unidad de operaciones especiales del gobierno de New Eridu, especializada en incursiones a los Hollow.",
+        ["Hoshimi Miyabi", "Tsukishiro Yanagi", "Harumasa", "Soukaku"]),
+
+    new Faccion("fac6", "Criminal Investigation Special Response Team", "New Eridu Police",
+        "https://static.wikitide.net/hoyodexwiki/4/43/Criminal_Investigation_Special_Response_Team_(ZZ-MU).png",
+        "dark",
+        "Unidad de respuesta especial de la policía de New Eridu. Investigan crímenes relacionados con los Hollow.",
+        ["Zhu Yuan", "Qingyi", "Seth Lowell", "Jane Doe"]),
+
+    new Faccion("fac7", "Estrellas de Lira", "Entertainment",
+        "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/01/21/5fcf72ce37090f2e6661fb3448fb4f39_4341270331890131564.png",
+        "warning",
+        "Agencia de entretenimiento de élite en New Eridu. Sus agentes combinan talento artístico con habilidades de combate.",
+        ["Astra Yao", "Evelyn"]),
+
+    new Faccion("fac8", "Escuadrón Obol", "Military",
+        "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Icon-Small-Faction-OBOL-Squad-02.webp",
+        "danger",
+        "Unidad militar de élite con un pasado oscuro. Sus soldados han sobrevivido misiones que nadie más pudo completar.",
+        ["Soldier 11", "Trigger", "Orphie y Magus"]),
+
+    new Faccion("fac9", "Spook Shack", "Online Community",
+        "https://img.game8.jp/11446488/9567dce1bb5a8ee3ba1f7dd1d82d9b77.png/show",
+        "secondary",
+        "Foro en línea dedicado a investigar fenómenos paranormales relacionados con los Hollow en New Eridu.",
+        ["Ukinami Yuzuha", "Alice Thymefield", "Komano Manato", "Lucia Elowen", "Yidhari Murphy"]),
+
+    new Faccion("fac10", "Krampus", "Law Enforcement",
+        "https://gabbutz.com/wp-content/uploads/2025/10/%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E3%82%B9%E3%81%AE%E9%BB%92%E6%9E%9D.webp",
+        "info",
+        "Autoridad de cumplimiento corporativo que actúa como jueces, fiscales y ejecutores contra empresas corruptas.",
+        ["Promeia", "Zhao", "Dialyn", "Banyue"]),
+
+    new Faccion("fac11", "Yunkui Summit", "Martial Arts Order",
+        "https://tse2.mm.bing.net/th/id/OIP.iL4Fp61UpA8eBcmunpT__gAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "success",
+        "Antigua orden de artes marciales con raíces en tradiciones ancestrales. Sus miembros son Cazadores del Vacío de élite.",
+        ["Yixuan", "Ye Shunguang", "Pan Yinhu", "Ju Fufu"]),
+
+    new Faccion("fac12", "Angels of Delusion", "Music & Entertainment",
+        "https://static.tvtropes.org/pmwiki/pub/images/faction_angels_of_delusion_icon_6.png",
+        "success",
+        "Grupo musical que ha conquistado New Eridu. Sus integrantes ocultan habilidades de combate bajo su imagen de ídolos.",
+        ["Nangong Yu", "Aria", "Sunna"]),
+
+    new Faccion("fac13", "Metropolitan Order Division", "Law & Order",
+        "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/02/14/98205622/4d16bf9d4550e4521c33dc690a27709e_4266334672771257816.png",
+        "warning",
+        "División especializada en el mantenimiento del orden en New Eridu. Sus agentes neutralizan amenazas internas.",
+        ["Cissia"]),
+
+    new Faccion("fac14", "Phaethon", "Sixth Street",
+        "https://img.gachabase.net/conv/zzz/assets/079312b01c2407d6326d2a31d9e1fe4a.png?q=50&sig=8ae4df236363063c499d9e08c0654e9b029e6e8bb3dc26bbf44ff9978fa3f07e",
+        "success",
+        "La tienda de video Random Play y su equipo de proxies. Operan como intermediarios en los Hollow.",
+        ["Pyrois"]),
+];
