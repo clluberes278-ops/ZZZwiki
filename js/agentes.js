@@ -1,6 +1,6 @@
 /* ============================================================
    Página de Agentes: estantería, filtros, buscador y modal de ficha.
-   Requiere (en este orden): datos/builds.js, modelos.js, datos/agentes.js
+   Requiere (en este orden): datos/builds.js, modelos.js, datos/agentes.js, datos/facciones.js
    ============================================================ */
 
 const BD_agentes = {};
@@ -10,6 +10,17 @@ listaAgentes.forEach(agente => {
         agente.dataBuilds = BD_Builds[agente.id];
     }
 });
+
+// Facción de cada agente: los miembros de facción se guardan por nombre (o id).
+const FACCION_DE = {};
+if (typeof listaFacciones !== "undefined") {
+    const porTexto = new Map();
+    listaAgentes.forEach(a => { porTexto.set(a.nombre.toLowerCase(), a); porTexto.set(a.id.toLowerCase(), a); });
+    listaFacciones.forEach(f => f.miembros.forEach(m => {
+        const agente = porTexto.get(m.toLowerCase());
+        if (agente && !FACCION_DE[agente.id]) FACCION_DE[agente.id] = f.nombre;
+    }));
+}
 
 // ---------- Render de builds y equipos (pestañas del modal) ----------
 function itemConImagen(item, tamano) {
@@ -52,8 +63,10 @@ function renderEquiposHTML(equipos) {
             const agente = BD_agentes[m.id];
             return `
             <li data-atributo="${escapar(agente?.atributo)}">
-                <img src="${escapar(agente?.imagen || IMAGEN_VACIA)}" alt="" loading="lazy"
-                     onerror="this.onerror=null;this.src='${IMAGEN_VACIA}'">
+                <span class="equipo-retrato">
+                    <img src="${escapar(agente?.imagen || IMAGEN_VACIA)}" alt="" loading="lazy"
+                         onerror="this.onerror=null;this.src='${IMAGEN_VACIA}'">
+                </span>
                 <span class="equipo-nombre">${escapar(agente ? agente.nombre : m.id)}</span>
                 <span class="equipo-rol">${escapar(nombreRol(m.rol))}</span>
             </li>`;
@@ -84,7 +97,22 @@ document.addEventListener("DOMContentLoaded", () => {
     const sinResult = document.getElementById("alerta-sin-resultados");
     if (!estante) return;
 
-    estante.innerHTML = listaAgentes.map(ag => ag.generarCard()).join("");
+    estante.innerHTML = listaAgentes.map(ag => ag.generarCard(FACCION_DE[ag.id])).join("");
+
+    // Orden: el de los datos (agrupados por facción), por nombre o por rango.
+    const ordenOriginal = [...estante.children];
+    const selectOrden = document.getElementById("orden-agentes");
+    selectOrden?.addEventListener("change", () => {
+        const agenteDe = li => BD_agentes[li.querySelector(".vhs").dataset.idAgente];
+        const porNombre = (x, y) => agenteDe(x).nombre.localeCompare(agenteDe(y).nombre, "es");
+        const ordenes = {
+            faccion: () => ordenOriginal,
+            nombre:  () => [...ordenOriginal].sort(porNombre),
+            rango:   () => [...ordenOriginal].sort((x, y) =>
+                         (agenteDe(x).rango || "Z").localeCompare(agenteDe(y).rango || "Z") || porNombre(x, y)),
+        };
+        estante.append(...(ordenes[selectOrden.value] || ordenes.faccion)());
+    });
 
     // Botones de filtro generados desde los catálogos: así nunca falta un atributo o rol.
     function crearFiltros(idGrupo, catalogo, campo) {
@@ -155,6 +183,10 @@ document.addEventListener("DOMContentLoaded", () => {
         $("modalNombre").textContent      = info.nombre;
         $("modalAtributo").textContent    = nombreAtributo(info.atributo);
         $("modalRol").textContent         = nombreRol(info.especificacion);
+        $("modalRango").textContent       = info.rango ? `Rango ${info.rango}` : "";
+        $("modalRango").hidden            = !info.rango;
+        $("modalFaccion").textContent     = FACCION_DE[info.id] || "";
+        $("modalFaccion").hidden          = !FACCION_DE[info.id];
         $("modalImagen").src              = info.imagen || IMAGEN_VACIA;
         $("modalImagen").alt              = `Retrato de ${info.nombre}`;
         $("modalDescripcion").textContent = info.descripcion || "Todavía no hay descripción.";
