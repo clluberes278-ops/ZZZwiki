@@ -2,30 +2,58 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Overview
+## Resumen
 
-Static, Spanish-language fan wiki for Zenless Zone Zero (an academic project). Plain HTML + CSS + vanilla JS with Bootstrap 5.3.3, Bootstrap Icons, Google Fonts and Material Symbols loaded from CDNs. There is no build step, package manager, linter or test suite.
+Wiki de fans de Zenless Zone Zero en español (proyecto académico). Es un sitio estático: HTML + CSS + JavaScript sin frameworks, con Bootstrap 5.3.3, Bootstrap Icons, Google Fonts (Orbitron, Rajdhani) y Material Symbols cargados por CDN. No hay paso de build, gestor de paquetes, linter ni tests. El usuario escribe en español; todo el texto de la UI, los identificadores y los valores de datos también están en español.
 
-## Running / deploying
+## Comandos
 
-- Run locally by serving the repo root with any static server, e.g. `python3 -m http.server 8000`, then open `http://localhost:8000/`. Opening the files directly also works since there are no fetches.
-- Deployment: `.github/workflows/static.yml` publishes the entire repo root to GitHub Pages on every push to `main`. Anything committed at the root is publicly served.
+```bash
+python3 -m http.server 8000        # servir el sitio en http://localhost:8000/
+node tools/validar-datos.js        # comprobar la coherencia de los datos de agentes/builds
+```
 
-## Structure and conventions
+`tools/validar-datos.js` carga `js/equipos_buils.js` y `js/personajes.js` en Node y verifica: ids de agente duplicados, claves de `BD_Builds` y miembros de equipos que no coinciden con un id de agente, y atributos/roles que no tienen botón de filtro en `personajes.html` ni estilo en `Base.css`. Sale con código 1 si hay problemas. Ejecútalo después de tocar cualquier dato de agentes.
 
-- `index.html` is the home page; every other page lives in `Componentes/` and therefore references assets with `../` (`../Estilos/Base.css`, `../js/...`). Keep relative paths correct when moving or adding pages.
-- Each page duplicates the same navbar, theme-toggle button (`#themeToggleBtn`) and footer markup — there is no templating, so nav/footer changes must be applied to all 7 HTML files.
-- `Estilos/Base.css` is the single custom stylesheet, layered over Bootstrap. Dark mode uses Bootstrap's `data-bs-theme` attribute on `<html>`.
-- UI text, identifiers, and data values are in Spanish; keep that consistent.
+## Despliegue
 
-## JavaScript architecture
+`.github/workflows/static.yml` publica **toda la raíz del repo** en GitHub Pages en cada push a `main`. Todo lo que se suba queda público.
 
-- `js/theme.js` — loaded on every page. Sets `data-bs-theme` from `localStorage['zzz-theme']` (falling back to `prefers-color-scheme`) and wires the toggle button.
-- `js/personajes.js` — shared by `personajes.html` and `facciones.html`. Defines classes `Agente` → `AgenteJugable` (inheritance) and `Faccion`, each with a `generarCard()` that returns an HTML string. Data lives in the arrays `listaAgentes` and `listaFacciones`. A single `DOMContentLoaded` handler checks which container exists (`#contenedor-agentes` or `#contenedor-facciones`) and renders only that page's content, plus filters/search and the agent detail modal (`#agenteModal`).
-- `js/equipos_buils.js` — defines the global `BD_Builds` object (builds, W-Engines, disc sets, teams, bangboos) keyed by agent id. **It must be loaded before `personajes.js`**, which merges it into `BD_agentes[id].dataBuilds` at startup. Agents without a `BD_Builds` entry fall back to the plain-text `buildpremium` / `buildF2P` / `sinergias` constructor fields.
+## Estructura de páginas
 
-### Data linkage gotchas
+- `index.html` es la portada; las demás páginas están en `Componentes/` y usan rutas con `../` (`../Estilos/Base.css`, `../js/...`).
+- No hay plantillas: la barra de navegación, el botón de tema (`#themeToggleBtn`), el `<head>` y el pie están copiados en los 7 HTML. Un cambio ahí se hace en todos los archivos.
+- Solo `personajes.html` y `facciones.html` tienen contenido generado por JS. `noticias.html`, `enlaces.html`, `contacto.html` y `politica.html` son HTML estático (más `theme.js`).
+- `Estilos/Base.css` es la única hoja propia. El modo oscuro usa el atributo `data-bs-theme` de Bootstrap en `<html>`; los ajustes oscuros se escriben como `[data-bs-theme="dark"] .clase`.
 
-- The agent `id` (first `AgenteJugable` constructor arg, e.g. `"Anby"`, `"Nekomata"`) is the join key: `BD_Builds` keys and team `miembros[].id` values must match it exactly, otherwise builds won't attach and team members render with a placeholder image and the raw id as name.
-- Filter buttons in `personajes.html` (`data-valor`) compare by exact string against the agent's `atributo` (`Electrico`, `Eter`, `Fisico`, `Fuego`, `Hielo`) and `especificacion` (`Atacante`, `Aturdidor`, `Auxiliar`, `Anomalo`, `Defensor`) — unaccented. `Agente.getColorAtributo()` maps the same attribute strings to Bootstrap color classes.
-- Images are all remote URLs (hotlinked); cards use `onerror` fallbacks to placehold.co.
+## Arquitectura JavaScript
+
+- `js/theme.js`: en todas las páginas. Aplica el tema guardado en `localStorage['zzz-theme']` (o `prefers-color-scheme`) y conecta el botón.
+- `js/equipos_buils.js`: define el global `BD_Builds`, indexado por id de agente. **Debe cargarse antes que `personajes.js`.**
+- `js/personajes.js`: clases `Agente` → `AgenteJugable` (herencia) y `Faccion`, cada una con `generarCard()` que devuelve un string HTML. Los datos están en `listaAgentes` y `listaFacciones`. Al cargar, crea `BD_agentes[id]` y le adjunta `dataBuilds = BD_Builds[id]`. Un único `DOMContentLoaded` mira qué contenedor existe (`#contenedor-agentes` o `#contenedor-facciones`) y solo renderiza esa página, más los filtros, el buscador y el modal `#agenteModal` (pestañas Perfil / Mejor Equipamiento / Equipos, rellenadas con `renderBuildHTML` y `renderEquiposHTML`).
+
+### Forma de una entrada de `BD_Builds`
+
+```js
+"IdAgente": {
+    buildPremium: { wengine: {nombre, imagen}, altWengines: [{nombre, imagen}], discSet: [{nombre, piezas, imagen}],
+                    mainStats: { 6: "...", 5: "...", 4: "..." }, substats: ["..."] },
+    buildF2P:     { /* misma forma */ },
+    equipos: [{ nombre, miembros: [{ id: "IdAgente", rol }], bangboo: {nombre, imagen}, bangbooAlt?: ["..."] }]
+}
+```
+
+Si un agente no tiene entrada, el modal usa los campos de texto `buildpremium` / `buildF2P` / `sinergias` del constructor de `AgenteJugable`.
+
+## Reglas de enlace de datos (fuente habitual de errores)
+
+- El **id** del agente (primer argumento de `new AgenteJugable(...)`, p. ej. `"Nekomata"`, `"Ukinami Yuzuha"`) es la clave que une todo. Las claves de `BD_Builds` y cada `miembros[].id` deben coincidir exactamente; si no, el miembro aparece con imagen de relleno y el id en crudo como nombre.
+- Los botones de filtro de `personajes.html` comparan con `data-valor` exacto (sin tildes) contra `atributo` y `especificacion`. Un atributo o rol nuevo necesita: botón en `#filtro-atributo` / `#filtro-rol`, color en `Agente.getColorAtributo()` y regla `.agente-imagen-wrapper[data-atributo="..."]` en `Base.css`.
+- `Faccion.miembros` son textos libres (nombres mostrados), **no** ids: no están enlazados a los agentes.
+- Las imágenes son URLs remotas enlazadas desde otros sitios; las tarjetas usan `onerror` con placehold.co como respaldo.
+
+## Problemas conocidos (al crear este archivo)
+
+`node tools/validar-datos.js` informa:
+- Varios equipos en `BD_Builds` (Sunna, Nangong Yu, Grace, Yanagi, Miyabi) usan `"Yuzuha"` en vez del id `"Ukinami Yuzuha"`.
+- Yixuan tiene atributo `Tinta` y rol `Ruptura`, que no tienen botón de filtro, color ni estilo CSS.
