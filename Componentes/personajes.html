@@ -1,186 +1,118 @@
 <!doctype html>
-<html lang="es">
-  <head>
+<html lang="es" data-bs-theme="light">
+<head>
     <meta charset="utf-8">
-    <link rel="icon" type="image/x-icon" href="https://upload-os-bbs.hoyolab.com/upload/2022/06/13/100427891/51296d07ef153ca7dd744dc31874d548_4734072724131588175.png">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Wiki de Zenless Zone Zero con información sobre personajes, facciones, noticias y mecánicas del juego.">
-    <meta name="keywords" content="Zenless Zone Zero, ZZZ Wiki, New Eridu, agentes, facciones, noticias, RPG acción">
+    <title>Agentes | ZZZ Wiki</title>
+    <meta name="description" content="Todos los agentes de Zenless Zone Zero con su atributo, rol, build recomendada y equipos.">
     <meta name="author" content="Proyecto Académico">
-    <meta name="theme-color" content="#0d6efd">
+    <meta name="theme-color" content="#FFC928">
+    <link rel="icon" type="image/png" href="https://upload-os-bbs.hoyolab.com/upload/2022/06/13/100427891/51296d07ef153ca7dd744dc31874d548_4734072724131588175.png">
+    <script>
+        // Aplica el tema guardado antes de pintar la página (evita el parpadeo claro→oscuro).
+        (function () { try { var t = localStorage.getItem("zzz-theme"); if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; document.documentElement.dataset.bsTheme = t; } catch (e) {} })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400..700,0..1,0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-    <title>Personajes - Agentes de Zenless Zone Zero</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-    <link href="../Estilos/Base.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  </head>
-  <body>
-    <div class="Cabecera">
-        <header>
-            <nav class="navbar navbar-expand-lg bg-body-tertiary">
-                <div class="container-fluid">
-                    <a class="navbar-brand fw-bold" href="../index.html">ZZZ Wiki</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div class="collapse navbar-collapse" id="navbarNav">
-                        <div class="navbar-nav">
-                            <a class="nav-link" href="facciones.html">Facciones</a>
-                            <a class="nav-link active" aria-current="page" href="personajes.html">Agentes</a>
-                            <a class="nav-link" href="noticias.html">Noticias</a>
-                            <a class="nav-link" href="enlaces.html">Enlaces</a>
-                            <a class="nav-link" href="contacto.html">Contacto</a>
-                        </div>
-                        <div class="navbar-nav ms-auto align-items-center">
-                            <button class="btn btn-outline-secondary btn-sm theme-toggle-btn" id="themeToggleBtn" type="button">🌙</button>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../Estilos/Base.css">
+</head>
+<body>
+    <div id="cabecera"></div>
+
+    <main id="contenido">
+        <div class="container">
+            <header class="titulo-pagina">
+                <h1>Agentes</h1>
+                <p>Elige un estuche para ver la historia del agente, su equipamiento recomendado y los equipos donde mejor rinde.</p>
+            </header>
+
+            <section class="filtros" aria-label="Filtros">
+                <div class="filtro-fila" role="group" aria-labelledby="titulo-atributo">
+                    <span class="filtro-titulo" id="titulo-atributo">Atributo</span>
+                    <div class="filtro-fila" id="filtro-atributo"></div>
+                </div>
+                <div class="filtro-fila" role="group" aria-labelledby="titulo-rol">
+                    <span class="filtro-titulo" id="titulo-rol">Rol</span>
+                    <div class="filtro-fila" id="filtro-rol"></div>
+                </div>
+                <div class="buscador">
+                    <label for="buscador-agentes">Nombre</label>
+                    <input type="search" id="buscador-agentes" placeholder="Por ejemplo, Ellen" autocomplete="off">
+                    <output id="conteo-agentes" aria-live="polite">0 agentes</output>
+                </div>
+            </section>
+
+            <!-- Generado por js/agentes.js con Agente.generarCard() -->
+            <ul class="estante" id="contenedor-agentes"></ul>
+
+            <div class="sin-resultados" id="alerta-sin-resultados" hidden>
+                <h2 class="h3">Ningún agente coincide</h2>
+                <p>Prueba otro nombre o quita alguno de los filtros.</p>
+                <button type="button" class="boton boton-linea" id="limpiar-filtros">Quitar filtros</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="pie"></div>
+
+    <!-- Ficha del agente (modal de Bootstrap) -->
+    <div class="modal fade" id="agenteModal" tabindex="-1" aria-labelledby="modalNombre" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h2 class="modal-title" id="modalNombre">Agente</h2>
+                        <p class="ficha-datos"><span class="chip chip-attr" id="modalAtributo"></span><span class="chip" id="modalRol"></span></p>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar ficha"></button>
+                </div>
+                <ul class="nav nav-tabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="perfil-tab" data-bs-toggle="tab" data-bs-target="#perfil" type="button" role="tab" aria-controls="perfil" aria-selected="true">Perfil</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="builds-tab" data-bs-toggle="tab" data-bs-target="#builds" type="button" role="tab" aria-controls="builds" aria-selected="false">Equipamiento</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="equipos-tab" data-bs-toggle="tab" data-bs-target="#equipos" type="button" role="tab" aria-controls="equipos" aria-selected="false">Equipos</button>
+                    </li>
+                </ul>
+                <div class="tab-content">
+                    <div class="tab-pane fade show active" id="perfil" role="tabpanel" aria-labelledby="perfil-tab">
+                        <div class="ficha-perfil">
+                            <div class="ficha-retrato"><img id="modalImagen" src="" alt=""></div>
+                            <p id="modalDescripcion"></p>
                         </div>
                     </div>
-                </div>
-            </nav>
-        </header>
-    </div>
-
-    <div class="container mt-5">
-      <h1 class="mb-4">Agentes</h1>
-
-      <!-- FILTROS -->
-      <div class="mb-4 filtros-agentes">
-        <div class="d-flex flex-wrap gap-3 align-items-center">
-          <div class="filtro-grupo d-flex flex-column gap-2">
-            <span class="fw-bold small text-muted filtro-label">ATRIBUTO</span>
-            <div class="btn-group flex-wrap" role="group" id="filtro-atributo">
-              <button class="btn btn-sm btn-outline-secondary active" data-filtro="atributo" data-valor="">Todos</button>
-              <button class="btn btn-sm btn-outline-warning"   data-filtro="atributo" data-valor="Electrico"><span class="material-symbols-outlined align-middle me-1">bolt</span>Eléctrico</button>
-              <button class="btn btn-sm btn-outline-success"   data-filtro="atributo" data-valor="Eter"><span class="material-symbols-outlined align-middle me-1">auto_awesome</span>Éter</button>
-              <button class="btn btn-sm btn-outline-secondary" data-filtro="atributo" data-valor="Fisico"><span class="material-symbols-outlined align-middle me-1">sports_mma</span>Físico</button>
-              <button class="btn btn-sm btn-outline-danger"    data-filtro="atributo" data-valor="Fuego"><span class="material-symbols-outlined align-middle me-1">fire_extinguisher</span>Fuego</button>
-              <button class="btn btn-sm btn-outline-info"      data-filtro="atributo" data-valor="Hielo"><span class="material-symbols-outlined align-middle me-1">ac_unit</span>Hielo</button>
-            </div>
-          </div>
-
-          <div class="filtro-grupo d-flex flex-column gap-2">
-            <span class="fw-bold small text-muted filtro-label">ROL</span>
-            <div class="btn-group flex-wrap" role="group" id="filtro-rol">
-              <button class="btn btn-sm btn-outline-secondary active" data-filtro="rol" data-valor="">Todos</button>
-              <button class="btn btn-sm btn-outline-dark" data-filtro="rol" data-valor="Atacante"><span class="material-symbols-outlined align-middle me-1">swords</span>Atacante</button>
-              <button class="btn btn-sm btn-outline-dark" data-filtro="rol" data-valor="Anomalo"><span class="material-symbols-outlined align-middle me-1">biotech</span>Anómalo</button>
-              <button class="btn btn-sm btn-outline-dark" data-filtro="rol" data-valor="Aturdidor"><span class="material-symbols-outlined align-middle me-1">flare</span>Aturdidor</button>
-              <button class="btn btn-sm btn-outline-dark" data-filtro="rol" data-valor="Auxiliar"><span class="material-symbols-outlined align-middle me-1">health_and_safety</span>Auxiliar</button>
-              <button class="btn btn-sm btn-outline-dark" data-filtro="rol" data-valor="Defensor"><span class="material-symbols-outlined align-middle me-1">shield</span>Defensor</button>
-            </div>
-          </div>
-
-          <div class="ms-auto d-flex align-items-center gap-2 buscador-wrapper">
-            <div class="input-group input-group-sm shadow-sm">
-              <span class="input-group-text bg-body-tertiary border-end-0 rounded-start-pill"><span class="material-symbols-outlined">search</span></span>
-              <input type="text" class="form-control form-control-sm rounded-end-pill" placeholder="Buscar agente..." id="buscador-agentes" aria-label="Buscar agente">
-            </div>
-            <span class="badge bg-secondary" id="conteo-agentes">0 agentes</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- CONTENEDOR DE CARDS - generado dinámicamente por personajes.js -->
-      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4" id="contenedor-agentes">
-        <!-- Las cards se insertan aquí via JavaScript (class Agente -> generarCard()) -->
-      </div>
-
-      <div id="alerta-sin-resultados" class="alert alert-warning d-none mt-3" role="alert">
-        <span class="material-symbols-outlined align-middle me-1">search_off</span>
-        No se encontraron agentes que coincidan con tu búsqueda o filtros.
-      </div>
-
-    </div>
-
-    <!-- FOOTER -->
-    <footer class="container text-center mt-5">
-        <p class="mb-1 text-muted">&copy; 2026 Zenless Zone Zero Wiki - Proyecto Académico</p>
-        <div class="social-icons d-flex justify-content-center gap-3 fs-4 mb-2">
-            <a href="https://twitter.com/ZZZ_EN" target="_blank" rel="noopener" class="social-icon" aria-label="X (Twitter)">
-                <i class="bi bi-twitter-x"></i>
-            </a>
-            <a href="https://www.youtube.com/@ZZZ_Official" target="_blank" rel="noopener" class="social-icon" aria-label="YouTube">
-                <i class="bi bi-youtube"></i>
-            </a>
-            <a href="https://www.instagram.com/zzz.official.en/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
-                <i class="bi bi-instagram"></i>
-            </a>
-            <a href="https://discord.com/invite/zenlesszonezero" target="_blank" rel="noopener" class="social-icon" aria-label="Discord">
-                <i class="bi bi-discord"></i>
-            </a>
-        </div>
-        <div class="social-links">
-            <a href="politica.html" class="text-decoration-none me-2">Política de Privacidad</a> |
-            <a href="contacto.html" class="text-decoration-none ms-2">Contacto</a>
-        </div>
-        <div class="footer-filler mt-3 small text-muted text-start" style="opacity: 0.6;">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-        </div>
-    </footer>
-
-    <!-- MODAL de detalles del agente -->
-    <div class="modal fade" id="agenteModal" tabindex="-1" aria-labelledby="agenteModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-lg">
-            <div class="modal-content">
-                <div class="modal-header bg-dark text-white border-bottom-0">
-                    <h5 class="modal-title fw-bold" id="modalNombre">Nombre del Agente</h5>
-                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body p-0">
-                    <ul class="nav nav-tabs nav-fill bg-light" id="agenteTabs" role="tablist">
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link active fw-bold" id="perfil-tab" data-bs-toggle="tab" data-bs-target="#perfil" type="button" role="tab">Perfil</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link fw-bold" id="builds-tab" data-bs-toggle="tab" data-bs-target="#builds" type="button" role="tab">Mejor Equipamiento</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link fw-bold" id="equipos-tab" data-bs-toggle="tab" data-bs-target="#equipos" type="button" role="tab">Equipos</button>
-                        </li>
-                    </ul>
-                    <div class="tab-content">
-                    <div class="tab-pane fade show active text-center" id="perfil" role="tabpanel">
-    <div class="agente-imagen-wrapper mb-3" id="modalImagenWrapper">
-        <img id="modalImagen" src="" alt="Agente" class="agente-imagen-modal">
-    </div>
-    <h6 class="text-muted mb-3">
-                                <span id="modalAtributo"></span> | <span id="modalRol"></span>
-                            </h6>
-                            <p id="modalDescripcion" class="small"></p>
+                    <div class="tab-pane fade" id="builds" role="tabpanel" aria-labelledby="builds-tab">
+                        <div class="builds">
+                            <section>
+                                <h3>Con su motor exclusivo <span class="texto-suave">La mejor opción si lo tienes.</span></h3>
+                                <div id="modalBuildPremium"></div>
+                            </section>
+                            <section>
+                                <h3>Sin gastar <span class="texto-suave">Piezas que se consiguen jugando.</span></h3>
+                                <div id="modalBuildF2P"></div>
+                            </section>
                         </div>
-                        <div class="tab-pane fade" id="builds" role="tabpanel">
-                            <div class="card border-warning mb-3 shadow-sm">
-                                <div class="card-header bg-warning text-dark fw-bold">Configuración Recomendada (Premium)</div>
-                                <div class="card-body">
-                                    <div id="modalBuildPremium" class="card-text small mb-0"></div>
-                                </div>
-                            </div>
-                            <div class="card border-info shadow-sm">
-                                <div class="card-header bg-info text-white fw-bold">Configuración Gratuita (Accesible)</div>
-                                <div class="card-body">
-                                    <div id="modalBuildF2P" class="card-text small mb-0"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="tab-pane fade p-3" id="equipos" role="tabpanel">
-                            <h6 class="fw-bold mb-3">
-                                <span class="material-symbols-outlined align-middle me-1">group</span>
-                                Equipos Recomendados
-                            </h6>
-                            <div id="modalEquiposContenedor"></div>
-                        </div>
-                    </div> <!-- /.tab-content -->
+                    </div>
+                    <div class="tab-pane fade" id="equipos" role="tabpanel" aria-labelledby="equipos-tab">
+                        <div id="modalEquiposContenedor"></div>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="../js/theme.js"></script>
-    <script src="../js/equipos_buils.js"></script>
-    <script src="../js/personajes.js"></script>
-  </body>
+    <script src="../js/layout.js" data-raiz=".." data-pagina="agentes"></script>
+    <script src="../js/datos/builds.js"></script>
+    <script src="../js/modelos.js"></script>
+    <script src="../js/datos/agentes.js"></script>
+    <script src="../js/agentes.js"></script>
+</body>
 </html>

@@ -1,86 +1,49 @@
 <!doctype html>
-<html lang="es">
-  <head>
+<html lang="es" data-bs-theme="light">
+<head>
     <meta charset="utf-8">
-    <link rel="icon" type="image/x-icon" href="https://upload-os-bbs.hoyolab.com/upload/2022/06/13/100427891/51296d07ef153ca7dd744dc31874d548_4734072724131588175.png">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Wiki de Zenless Zone Zero con información sobre personajes, facciones, noticias y mecánicas del juego.">
-    <meta name="keywords" content="Zenless Zone Zero, ZZZ Wiki, New Eridu, agentes, facciones, noticias, RPG acción">
+    <title>Política de privacidad | ZZZ Wiki</title>
+    <meta name="description" content="Cómo trata los datos este sitio académico.">
     <meta name="author" content="Proyecto Académico">
-    <meta name="theme-color" content="#0d6efd">
+    <meta name="theme-color" content="#FFC928">
+    <link rel="icon" type="image/png" href="https://upload-os-bbs.hoyolab.com/upload/2022/06/13/100427891/51296d07ef153ca7dd744dc31874d548_4734072724131588175.png">
+    <script>
+        // Aplica el tema guardado antes de pintar la página (evita el parpadeo claro→oscuro).
+        (function () { try { var t = localStorage.getItem("zzz-theme"); if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; document.documentElement.dataset.bsTheme = t; } catch (e) {} })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400..700,0..1,0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-    <title>Política de Privacidad - ZZZ Wiki</title>
-    <link href="../Estilos/Base.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  </head>
-  <body>
-    <div class="Cabecera">
-      <header>
-        <nav class="navbar navbar-expand-lg">
-          <div class="container-fluid">
-            <a class="navbar-brand fw-bold" href="../index.html">ZZZ Wiki</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-              <div class="navbar-nav">
-                <a class="nav-link" href="facciones.html">Facciones</a>
-                <a class="nav-link" href="personajes.html">Agentes</a>
-                <a class="nav-link" href="noticias.html">Noticias</a>
-                <a class="nav-link" href="enlaces.html">Enlaces</a>
-                <a class="nav-link" href="contacto.html">Contacto</a>
-              </div>
-              <div class="navbar-nav ms-auto align-items-center">
-                <button class="btn btn-outline-secondary btn-sm theme-toggle-btn" id="themeToggleBtn" type="button">🌙</button>
-              </div>
-            </div>
-          </div>
-        </nav>
-      </header>
-    </div>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../Estilos/Base.css">
+</head>
+<body>
+    <div id="cabecera"></div>
 
-    <main class="container mt-5">
-      <h1 class="mb-4">Política de Privacidad</h1>
-      <p>Esta página describe el tratamiento de datos en este sitio académico de demostración. No se recopila información personal real a través de esta web.</p>
-      <ol class="mb-4">
-        <li>Este sitio es una maqueta de proyecto y no utiliza bases de datos de usuarios.</li>
-        <li>Los mensajes enviados desde el correo electrónico se gestionan solo para contestar dudas.</li>
-        <li>No se comparte información con terceros.</li>
-      </ol>
-      <p>En caso de contactar por correo, los datos recibidos se usan únicamente para responder y no se almacenan de forma automatizada.</p>
+    <main id="contenido">
+        <div class="container">
+            <header class="titulo-pagina">
+                <h1>Política de privacidad</h1>
+                <p>Este es un sitio académico de demostración. No recopila datos personales.</p>
+            </header>
+
+            <div class="prosa">
+                <ol>
+                    <li>El sitio no tiene cuentas de usuario ni bases de datos.</li>
+                    <li>Lo único que se guarda en tu navegador es tu preferencia de tema claro u oscuro.</li>
+                    <li>Los correos que nos envíes solo se usan para responderte y no se comparten con terceros.</li>
+                    <li>Los vídeos y mapas insertados (YouTube y Google Maps) siguen las políticas de privacidad de esos servicios.</li>
+                </ol>
+            </div>
+        </div>
     </main>
 
-    <div class="pie mt-5 py-4 border-top bg-light">
-      <footer class="container text-center">
-        <p class="mb-1 text-muted">&copy; 2026 Zenless Zone Zero Wiki - Proyecto Académico</p>
-        <div class="social-icons d-flex justify-content-center gap-3 fs-4 mb-2">
-            <a href="https://twitter.com/ZZZ_EN" target="_blank" rel="noopener" class="social-icon" aria-label="X (Twitter)">
-                <i class="bi bi-twitter-x"></i>
-            </a>
-            <a href="https://www.youtube.com/@ZZZ_Official" target="_blank" rel="noopener" class="social-icon" aria-label="YouTube">
-                <i class="bi bi-youtube"></i>
-            </a>
-            <a href="https://www.instagram.com/zzz.official.en/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
-                <i class="bi bi-instagram"></i>
-            </a>
-            <a href="https://discord.com/invite/zenlesszonezero" target="_blank" rel="noopener" class="social-icon" aria-label="Discord">
-                <i class="bi bi-discord"></i>
-            </a>
-        </div>
-        <div class="social-links">
-          <a href="enlaces.html" class="text-decoration-none me-2">Enlaces</a> |
-          <a href="contacto.html" class="text-decoration-none ms-2">Contacto</a>
-        </div>
-        <div class="footer-filler mt-3 small text-muted text-start" style="opacity: 0.6;">
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-        </div>
-      </footer>
-    </div>
+    <div id="pie"></div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="../js/theme.js"></script>
-  </body>
+    <script src="../js/layout.js" data-raiz=".." data-pagina="politica"></script>
+</body>
 </html>
