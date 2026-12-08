@@ -4,7 +4,7 @@ const listaFacciones = [
         "https://tse3.mm.bing.net/th/id/OIP.UZbmdk6X593VnNlHr82BQQAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
         "info",
         "Agencia de mensajería liderada por Nicole Demara. Operan en New Eridu aceptando todo tipo de encargos.",
-        ["Nicole Demara", "Anby Demara", "Billy Kid", "Nekomata"]),
+        ["Nicole Demara", "Anby Demara", "Billy Kid", "Nekomata", "Starlight - Billy Kid"]),
 
     new Faccion("fac2", "Belobog Heavy", "Brant Street",
         "https://tse3.mm.bing.net/th/id/OIP.CTjfHDBXI5ujYnwS0HR2TAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -19,7 +19,7 @@ const listaFacciones = [
         ["Von Lycaon", "Ellen Joe", "Alexandrina Sebastiane", "Corin Wickes"]),
 
     new Faccion("fac4", "Sons of Calydon", "Outer Rim",
-        "https://static.tvtropes.org/pmwiki/pub/images/sons_of_calydon.png",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/36/Faction_Sons_of_Calydon_Icon.png",
         "warning",
         "Una banda de moteros que domina las rutas comerciales fuera de New Eridu.",
         ["Caesar King", "Burnice White", "Piper Wheel", "Lucy", "Lighter", "Pulchra"]),
@@ -43,10 +43,10 @@ const listaFacciones = [
         ["Astra Yao", "Evelyn"]),
 
     new Faccion("fac8", "Escuadrón Obol", "Military",
-        "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Icon-Small-Faction-OBOL-Squad-02.webp",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/6/68/Faction_Obol_Squad_Icon.png",
         "danger",
         "Unidad militar de élite con un pasado oscuro. Sus soldados han sobrevivido misiones que nadie más pudo completar.",
-        ["Soldier 11", "Trigger", "Orphie y Magus"]),
+        ["Soldier 11", "Trigger", "Orphie y Magus", "Seed"]),
 
     new Faccion("fac9", "Spook Shack", "Online Community",
         "https://img.game8.jp/11446488/9567dce1bb5a8ee3ba1f7dd1d82d9b77.png/show",
@@ -58,7 +58,7 @@ const listaFacciones = [
         "https://gabbutz.com/wp-content/uploads/2025/10/%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E3%82%B9%E3%81%AE%E9%BB%92%E6%9E%9D.webp",
         "info",
         "Autoridad de cumplimiento corporativo que actúa como jueces, fiscales y ejecutores contra empresas corruptas.",
-        ["Promeia", "Zhao", "Dialyn", "Banyue"]),
+        ["Promeia", "Zhao", "Dialyn", "Banyue", "Phoenix Reffaella"]),
 
     new Faccion("fac11", "Yunkui Summit", "Martial Arts Order",
         "https://tse2.mm.bing.net/th/id/OIP.iL4Fp61UpA8eBcmunpT__gAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -67,7 +67,7 @@ const listaFacciones = [
         ["Yixuan", "Ye Shunguang", "Pan Yinhu", "Ju Fufu"]),
 
     new Faccion("fac12", "Angels of Delusion", "Music & Entertainment",
-        "https://static.tvtropes.org/pmwiki/pub/images/faction_angels_of_delusion_icon_6.png",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/8/81/Faction_Angels_of_Delusion_Icon.png",
         "success",
         "Grupo musical que ha conquistado New Eridu. Sus integrantes ocultan habilidades de combate bajo su imagen de ídolos.",
         ["Nangong Yu", "Aria", "Sunna"]),
@@ -76,11 +76,59 @@ const listaFacciones = [
         "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/02/14/98205622/4d16bf9d4550e4521c33dc690a27709e_4266334672771257816.png",
         "warning",
         "División especializada en el mantenimiento del orden en New Eridu. Sus agentes neutralizan amenazas internas.",
-        ["Cissia"]),
+        ["Cissia", "Severian Lowell"]),
 
     new Faccion("fac14", "Phaethon", "Sixth Street",
-        "https://img.gachabase.net/conv/zzz/assets/079312b01c2407d6326d2a31d9e1fe4a.png?q=50&sig=8ae4df236363063c499d9e08c0654e9b029e6e8bb3dc26bbf44ff9978fa3f07e",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/fd/Faction_Phaethon_Icon.png",
         "success",
         "La tienda de video Random Play y su equipo de proxies. Operan como intermediarios en los Hollow.",
         ["Pyrois"]),
+
+    new Faccion("fac15", "Escuadrón Silver", "Defense Force",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b5/Faction_Defense_Force_-_Silver_Squad_Icon.png",
+        "secondary",
+        "Antigua unidad de élite de la Fuerza de Defensa de New Eridu, desaparecida tras la caída de la antigua capital. Anby combatió en ella con el nombre de Soldier 0.",
+        ["Soldier 0 - Anby"]),
+
+    new Faccion("fac16", "Mockingbird", "Phantom Thieves",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/5f/Faction_Mockingbird_Icon.png",
+        "secondary",
+        "Banda de ladrones de guante blanco que roba a los ricos y poderosos de New Eridu. La lidera Hugo, antiguo compañero de Lycaon.",
+        ["Hugo Vlad", "Vivian Banshee"]),
+
+    new Faccion("fac17", "External Strategy Department", "Roscaelifer",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/8/88/Faction_External_Strategy_Department_Icon.png",
+        "secondary",
+        "Departamento de Roscaelifer encargado de la diplomacia y la cooperación con New Eridu, con un centro tecnológico puntero en Bangboo.",
+        ["Velina Airgid", "Norma Hollowell"]),
+
+    new Faccion("fac18", "Airspace Patrol Department", "Roscaelifer",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/ef/Faction_Airspace_Patrol_Department_Icon.png",
+        "secondary",
+        "Cuerpo de Roscaelifer que vigila y defiende el espacio aéreo de la ciudad flotante bajo el mando de Lindverne Sunbringer.",
+        ["Sigrid de L'Azur"]),
+
+    new Faccion("fac19", "Flint Workshop", "Roscaelifer",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/e6/Faction_Flint_Workshop_Icon.png",
+        "secondary",
+        "Taller de la familia Flint, la única fuente de Porcelloy del mundo, el material del que depende la vida diaria de Roscaelifer.",
+        ["Claret Flint", "Roxy Ifrita Pryce"]),
+
+    new Faccion("fac20", "Roscaelifer", "Celestial Nexus",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4f/Faction_Roscaelifer_Icon.png",
+        "secondary",
+        "Ciudad sobre las nubes gobernada por las tres hermanas Sunbringer, Cazadoras del Vacío que dirigen la lucha contra los Hollows.",
+        ["Sunbringer"]),
+
+    new Faccion("fac21", "Covenant of Dayat", "Secret Organization",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/55/Faction_Covenant_of_Dayat_Icon.png",
+        "secondary",
+        "Organización secreta formada en torno a veteranos de la Guardia de los Báculos y Cazadores del Vacío de primera generación.",
+        ["Remielle Dan"]),
+
+    new Faccion("fac22", "Unknown Realm", "Crossover",
+        "https://static.wikia.nocookie.net/zenless-zone-zero/images/0/05/Faction_Unknown_Realm_Icon.png",
+        "secondary",
+        "Agentes llegados de otros mundos en colaboraciones especiales, como los invitados de Honkai: Star Rail.",
+        ["Robin"]),
 ];
