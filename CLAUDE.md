@@ -42,11 +42,18 @@ Archivos:
 
 ### Datos
 
+- Firma: `new AgenteJugable(id, nombre, imagen, atributo, especificacion, descripcion, buildpremium, buildF2P, sinergias, rango)`; `rango` es `"S"` o `"A"` (los textos `buildpremium`/`buildF2P`/`sinergias` son respaldo y suelen ir vacíos). La facción que muestra la carta se deduce de `listaFacciones`, por eso `personajes.html` también carga `datos/facciones.js`.
 - El **id** de agente (primer argumento de `new AgenteJugable(...)`) une todo: claves de `BD_Builds` y `miembros[].id` de los equipos deben coincidir exactamente.
-- Valores sin tilde: atributos `Fisico, Fuego, Hielo, Electrico, Eter, Tinta`; roles `Atacante, Aturdidor, Anomalo, Auxiliar, Defensor, Ruptura`. Un atributo nuevo necesita entrada en `ATRIBUTOS` y una regla `[data-atributo="..."]` en `Base.css` (con `--attr` y `--attr-texto` legible).
+- Valores sin tilde: atributos `Fisico, Fuego, Hielo, Electrico, Eter, Tinta, Viento`; roles `Atacante, Aturdidor, Anomalo, Auxiliar, Defensor, Ruptura`. Un atributo nuevo necesita entrada en `ATRIBUTOS` y una regla `[data-atributo="..."]` en `Base.css` (con `--attr` y `--attr-texto` legible).
 - Forma de `BD_Builds[id]`: `{ buildPremium, buildF2P, equipos }`; cada build tiene `wengine {nombre, imagen}`, `altWengines[]`, `discSet[{nombre, piezas, imagen}]`, `mainStats {4,5,6}`, `substats[]`; cada equipo `{ nombre, miembros[{id, rol}], bangboo {nombre, imagen}, bangbooAlt?[] }`.
-- Las imágenes son URLs remotas enlazadas; todas tienen `onerror` con una imagen de respaldo.
+- Las imágenes son URLs remotas enlazadas; todas tienen `onerror` con una imagen de respaldo. Patrones que funcionan (zzz.gg solo sirve ciertos tamaños; los nombres antiguos `Weapon_A_07.png`/`Equip_*_01.png` dan 404):
+  - Retratos: `https://zzz.gg/_ipx/w_1100&q_70/images/IconRoleNN.png`
+  - Motores W: `https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_*.png`
+  - Discos: `https://zzz.gg/_ipx/q_70&s_80x80/images/Suit<Nombre>.png`
+  - Bangboo: `https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRoleNN.png`
+  - Fandom (`static.wikia.nocookie.net`): **sin** el sufijo `/revision/latest?cb=…`, que devuelve 404 cuando la petición lleva referer de otro sitio.
+  - Para comprobar una URL como lo haría el navegador: `curl -s -o /dev/null -w '%{http_code}' -A Mozilla/5.0 -e https://example.com/ URL`.
 
 ## Diseño ("Señalética de New Eridu")
 
-Tokens en `:root` / `[data-bs-theme="dark"]` de `Estilos/Base.css`: `--hormigon` (fondo), `--plastico` (superficies), `--tinta` (texto), `--senal` (único acento, amarillo `#FFC928`), `--linea`. El amarillo siempre lleva texto `#1A1C22` encima, nunca se usa como color de texto. Los colores de atributo (`--attr`) solo aparecen donde dan información (lomo VHS, chips, anillos de avatar). Tipos: Big Shoulders Display para rótulos (h1–h3, nombres) y Archivo para el texto. El elemento distintivo son las tarjetas de agente como estuches VHS (`.vhs`); el resto del sitio es sobrio, alineado a la izquierda, sin etiquetas en mayúsculas. Los componentes de Bootstrap se adaptan sobrescribiendo sus variables `--bs-*`, no con `!important`.
+Tokens en `:root` / `[data-bs-theme="dark"]` de `Estilos/Base.css`: `--hormigon` (fondo), `--plastico` (superficies), `--tinta` (texto), `--senal` (único acento, amarillo `#FFC928`), `--linea`. El amarillo siempre lleva texto `#1A1C22` encima, nunca se usa como color de texto. Los colores de atributo (`--attr`) solo aparecen donde dan información (lomo VHS, chips, anillos de avatar). Tipos: Big Shoulders Display para rótulos (h1–h3, nombres) y Archivo para el texto. El elemento distintivo son las tarjetas de agente como estuches VHS (`.vhs`: lomo con rango, rol en vertical e icono del atributo; portada con retrato completo en `object-fit: contain`; etiqueta con nombre y facción). Los retratos de cuerpo entero nunca se recortan con `cover` salvo en avatares circulares, donde se usa `object-position` arriba para mostrar la cara; el resto del sitio es sobrio, alineado a la izquierda, sin etiquetas en mayúsculas. Los componentes de Bootstrap se adaptan sobrescribiendo sus variables `--bs-*`, no con `!important`.

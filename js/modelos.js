@@ -21,6 +21,7 @@ const ATRIBUTOS = {
     Electrico: { nombre: "Eléctrico", icono: "bolt" },
     Eter:      { nombre: "Éter",      icono: "auto_awesome" },
     Tinta:     { nombre: "Tinta",     icono: "ink_pen" },
+    Viento:    { nombre: "Viento",    icono: "air" },
 };
 
 const ROLES = {
@@ -50,21 +51,30 @@ class Agente {
         this.descripcion    = descripcion;
     }
 
-    /* Estuche VHS: lomo con el color del atributo + portada con el retrato. */
-    generarCard() {
-        const atributo = escapar(this.atributo);
+    /* Estuche VHS.
+       Lomo (color del atributo): rango arriba, rol en vertical, icono del atributo abajo.
+       Portada: retrato. Etiqueta: nombre y facción.
+       faccion = nombre de la facción o null (lo calcula la página a partir de listaFacciones). */
+    generarCard(faccion = null) {
+        const atributo = ATRIBUTOS[this.atributo] || { nombre: this.atributo || "?", icono: "help" };
+        const rol      = ROLES[this.especificacion] || { nombre: this.especificacion || "?", icono: "help" };
+        const rango    = this.rango || "";
+        const resumen  = [this.nombre, rango && `rango ${rango}`, atributo.nombre, rol.nombre, faccion].filter(Boolean).join(", ");
         return `
-        <li class="agente-card" data-atributo="${atributo}">
-            <button type="button" class="vhs" data-id-agente="${escapar(this.id)}"
-                    aria-label="Ver ficha de ${escapar(this.nombre)}">
-                <span class="vhs-lomo" aria-hidden="true">${escapar(this.nombre)}</span>
+        <li class="agente-card" data-atributo="${escapar(this.atributo)}"${rango ? ` data-rango="${escapar(rango)}"` : ""}>
+            <button type="button" class="vhs" data-id-agente="${escapar(this.id)}" aria-label="${escapar(resumen)}. Ver ficha">
+                <span class="vhs-lomo" aria-hidden="true">
+                    ${rango ? `<span class="vhs-rango">${escapar(rango)}</span>` : ""}
+                    <span class="vhs-rol">${escapar(rol.nombre)}</span>
+                    <span class="material-symbols-outlined vhs-icono" title="${escapar(atributo.nombre)}">${atributo.icono}</span>
+                </span>
                 <span class="vhs-portada">
                     <img src="${escapar(this.imagen || IMAGEN_VACIA)}" alt="" loading="lazy"
                          onerror="this.onerror=null;this.src='${IMAGEN_VACIA}'">
                 </span>
-                <span class="vhs-etiqueta">
+                <span class="vhs-etiqueta" aria-hidden="true">
                     <span class="vhs-nombre">${escapar(this.nombre)}</span>
-                    <span class="vhs-datos">${escapar(nombreAtributo(this.atributo))}, ${escapar(nombreRol(this.especificacion))}</span>
+                    <span class="vhs-datos">${escapar(faccion || "Sin facción")}</span>
                 </span>
             </button>
         </li>`;
@@ -75,8 +85,9 @@ class Agente {
 // HERENCIA - AgenteJugable extiende Agente
 // ============================================================
 class AgenteJugable extends Agente {
-    constructor(id, nombre, imagen, atributo, especificacion, descripcion, buildpremium, buildF2P, sinergias) {
+    constructor(id, nombre, imagen, atributo, especificacion, descripcion, buildpremium, buildF2P, sinergias, rango = "") {
         super(id, nombre, imagen, atributo, especificacion, descripcion);
+        this.rango        = rango;   // "S" o "A"
         this.buildpremium = buildpremium;
         this.buildF2P     = buildF2P;
         this.sinergias    = sinergias;

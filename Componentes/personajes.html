@@ -42,6 +42,14 @@
                 <div class="buscador">
                     <label for="buscador-agentes">Nombre</label>
                     <input type="search" id="buscador-agentes" placeholder="Por ejemplo, Ellen" autocomplete="off">
+                    <div class="orden">
+                        <label for="orden-agentes">Ordenar</label>
+                        <select id="orden-agentes">
+                            <option value="faccion">Por facción</option>
+                            <option value="nombre">Por nombre</option>
+                            <option value="rango">Por rango</option>
+                        </select>
+                    </div>
                     <output id="conteo-agentes" aria-live="polite">0 agentes</output>
                 </div>
             </section>
@@ -66,7 +74,7 @@
                 <div class="modal-header">
                     <div>
                         <h2 class="modal-title" id="modalNombre">Agente</h2>
-                        <p class="ficha-datos"><span class="chip chip-attr" id="modalAtributo"></span><span class="chip" id="modalRol"></span></p>
+                        <p class="ficha-datos"><span class="chip chip-attr" id="modalAtributo"></span><span class="chip" id="modalRol"></span><span class="chip chip-rango" id="modalRango"></span><span class="chip" id="modalFaccion"></span></p>
                     </div>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar ficha"></button>
                 </div>
@@ -113,6 +121,7 @@
     <script src="../js/datos/builds.js"></script>
     <script src="../js/modelos.js"></script>
     <script src="../js/datos/agentes.js"></script>
+    <script src="../js/datos/facciones.js"></script>
     <script src="../js/agentes.js"></script>
 </body>
 </html>

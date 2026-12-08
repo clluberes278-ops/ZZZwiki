@@ -64,6 +64,7 @@
 [data-atributo="Electrico"] { --attr: #3D7BF0; --attr-texto: #FFFFFF; }
 [data-atributo="Eter"]      { --attr: #E0489B; --attr-texto: #1A1C22; }
 [data-atributo="Tinta"]     { --attr: #7A55C8; --attr-texto: #FFFFFF; }
+[data-atributo="Viento"]    { --attr: #3DBE8B; --attr-texto: #1A1C22; }
 
 /* ---------- Base ---------- */
 body {
@@ -421,16 +422,17 @@ a:hover { text-decoration-color: currentColor; }
     padding: 0;
     margin: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
     gap: 1.75rem 1.25rem;
 }
+.agente-card { display: flex; }
 .agente-card[hidden] { display: none; }
 
 .vhs {
     width: 100%;
     display: grid;
-    grid-template-columns: 2.1rem 1fr;
-    grid-template-rows: 1fr auto;
+    grid-template-columns: 2.25rem 1fr;
+    grid-template-rows: auto 1fr;
     text-align: left;
     padding: 0;
     background: var(--plastico);
@@ -445,26 +447,55 @@ a:hover { text-decoration-color: currentColor; }
     transform: translate(-3px, -3px);
     box-shadow: var(--sombra-dura);
 }
+
+/* Lomo: rango, rol en vertical, icono del atributo */
 .vhs-lomo {
     grid-row: 1 / 3;
     background: var(--attr);
     color: var(--attr-texto);
+    border-right: 2px solid var(--tinta);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+    padding: .45rem 0 .55rem;
+    min-width: 0;
+}
+.vhs-rango {
+    font-family: var(--fuente-rotulo);
+    font-weight: 900;
+    font-size: 1.25rem;
+    line-height: 1;
+    width: 1.6rem;
+    height: 1.6rem;
+    display: grid;
+    place-items: center;
+    border-radius: var(--radio-chico);
+    background: var(--plastico);
+    color: var(--tinta);
+    border: 2px solid var(--tinta);
+}
+[data-rango="S"] .vhs-rango { background: var(--senal); color: #1A1C22; border-color: #1A1C22; }
+.vhs-rol {
+    flex: 1;
     writing-mode: vertical-rl;
     transform: rotate(180deg);
     font-family: var(--fuente-rotulo);
     font-weight: 800;
     font-size: 1.05rem;
-    letter-spacing: .02em;
-    padding: .6rem 0;
-    display: flex;
-    align-items: center;
+    letter-spacing: .03em;
     white-space: nowrap;
     overflow: hidden;
-    border-left: 2px solid var(--tinta);
+    text-align: right;
 }
+.vhs-icono { font-size: 1.35rem; }
+
+/* Portada: retrato de cuerpo entero sin recortes, apoyado abajo */
 .vhs-portada {
-    aspect-ratio: 1;
-    background: color-mix(in srgb, var(--attr) 24%, var(--plastico));
+    aspect-ratio: 4 / 5;
+    background:
+        radial-gradient(circle at 50% 70%, color-mix(in srgb, var(--attr) 45%, transparent) 0, transparent 70%),
+        color-mix(in srgb, var(--attr) 16%, var(--plastico));
     display: flex;
     align-items: flex-end;
     justify-content: center;
@@ -474,11 +505,16 @@ a:hover { text-decoration-color: currentColor; }
     width: 100%;
     height: 100%;
     object-fit: contain;
-    object-position: bottom;
+    object-position: center bottom;
+    transition: transform .2s ease;
 }
+.vhs:hover .vhs-portada img, .vhs:focus-visible .vhs-portada img { transform: scale(1.04); }
+
+/* Etiqueta: nombre (siempre reserva 2 líneas para que todas las cartas midan igual) y facción */
 .vhs-etiqueta {
     display: grid;
-    gap: .15rem;
+    align-content: start;
+    gap: .25rem;
     padding: .6rem .7rem .7rem;
     border-top: 2px solid var(--tinta);
 }
@@ -487,8 +523,32 @@ a:hover { text-decoration-color: currentColor; }
     font-weight: 800;
     font-size: 1.35rem;
     line-height: 1;
+    min-height: 2em;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
 }
-.vhs-datos { font-size: .8rem; color: var(--tinta-suave); }
+.vhs-datos {
+    font-size: .8rem;
+    color: var(--tinta-suave);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Orden */
+.orden { display: flex; align-items: center; gap: .75rem; }
+.orden label { font-weight: 700; color: var(--tinta-suave); }
+.orden select {
+    font: inherit;
+    font-weight: 600;
+    padding: .45rem 2rem .45rem .75rem;
+    border: 2px solid var(--tinta);
+    border-radius: var(--radio-chico);
+    background-color: var(--hormigon);
+    color: var(--tinta);
+}
 
 /* ---------- Modal de ficha ---------- */
 #agenteModal .modal-content {
@@ -514,6 +574,8 @@ a:hover { text-decoration-color: currentColor; }
     color: var(--tinta);
 }
 .chip-attr { background: var(--attr); color: var(--attr-texto); }
+.chip-rango { background: var(--senal); color: #1A1C22; }
+.chip[hidden] { display: none; }
 
 #agenteModal .nav-tabs {
     --bs-nav-tabs-border-color: var(--linea);
@@ -575,14 +637,25 @@ a:hover { text-decoration-color: currentColor; }
 .equipo h4 { margin-bottom: 1rem; }
 .equipo-miembros {
     list-style: none; padding: 0; margin: 0 0 1rem;
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 1rem;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 1rem;
 }
-.equipo-miembros li { display: grid; justify-items: start; gap: .2rem; }
-.equipo-miembros img {
-    width: 72px; height: 72px; object-fit: cover; border-radius: 50%;
-    background: color-mix(in srgb, var(--attr) 30%, var(--hormigon));
-    border: 3px solid var(--attr);
+.equipo-miembros li { display: grid; justify-items: start; gap: .25rem; }
+.equipo-retrato {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: var(--radio);
+    border: 2px solid var(--tinta);
+    border-top: 6px solid var(--attr);
+    background:
+        radial-gradient(circle at 50% 70%, color-mix(in srgb, var(--attr) 45%, transparent) 0, transparent 70%),
+        color-mix(in srgb, var(--attr) 16%, var(--plastico));
+    margin-bottom: .25rem;
 }
+.equipo-retrato img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
 .equipo-nombre { font-weight: 700; line-height: 1.2; }
 .equipo-rol { font-size: .8rem; color: var(--tinta-suave); }
 .equipo-bangboo { display: flex; align-items: center; gap: .75rem; margin: 0; color: var(--tinta-suave); }
@@ -640,7 +713,7 @@ a:hover { text-decoration-color: currentColor; }
 }
 .miembro a:hover { border-color: var(--tinta); }
 .miembro img {
-    width: 34px; height: 34px; border-radius: 50%; object-fit: cover;
+    width: 34px; height: 34px; border-radius: 50%; object-fit: cover; object-position: 50% 6%;
     background: color-mix(in srgb, var(--attr) 35%, var(--hormigon));
     border: 2px solid var(--attr);
 }

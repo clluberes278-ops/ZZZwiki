@@ -6,26 +6,26 @@ const BD_Builds = {
 
     "Sunna": {
         buildPremium: {
-            wengine: { nombre: "Thoughtbop", imagen: "https://tse2.mm.bing.net/th/id/OIP.amjLgo1inFvew0ANZNx5jgAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" },
+            wengine: { nombre: "Thoughtbop", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1491.png" },
             altWengines: [
-                { nombre: "Weeping Cradle",   imagen: "https://mintparm.jp/zenlesszonezero/wp-content/uploads/2024/09/Weeping-Cradle.webp" },
-                { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" }
+                { nombre: "Weeping Cradle",   imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1211.png" },
+                { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" }
             ],
             discSet: [
-                { nombre: "Moonlight Lullaby", piezas: 4, imagen: "https://img.game8.co/4254751/7e0cf5cd2fbb0dc0459e3d50e50bb49a.png/show" },
-                { nombre: "Astral Voice",      piezas: 2, imagen: "https://techwiser.com/wp-content/uploads/2025/06/1-25.webp" }
+                { nombre: "Moonlight Lullaby", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitMoonlightLullaby.png" },
+                { nombre: "Astral Voice",      piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitAstralVoice.png" }
             ],
             mainStats: { 6: "Regen. de Energía / ATQ", 5: "ATQ", 4: "ATQ" },
             substats: ["ATQ", "Prob. de Golpe Crítico", "Daño Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Cradle", imagen: "https://mintparm.jp/zenlesszonezero/wp-content/uploads/2024/09/Weeping-Cradle.webp" },
+            wengine: { nombre: "Weeping Cradle", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1211.png" },
             altWengines: [
-                { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" }
+                { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" }
             ],
             discSet: [
-                { nombre: "Moonlight Lullaby", piezas: 4, imagen: "https://img.game8.co/4254751/7e0cf5cd2fbb0dc0459e3d50e50bb49a.png/show" },
-                { nombre: "Astral Voice",      piezas: 2, imagen: "https://techwiser.com/wp-content/uploads/2025/06/1-25.webp" }
+                { nombre: "Moonlight Lullaby", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitMoonlightLullaby.png" },
+                { nombre: "Astral Voice",      piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitAstralVoice.png" }
             ],
             mainStats: { 6: "Regen. de Energía / ATQ", 5: "ATQ", 4: "ATQ" },
             substats: ["ATQ", "Prob. de Golpe Crítico", "Daño Crítico"]
@@ -38,7 +38,7 @@ const BD_Builds = {
                     { id: "Billy", rol: "Atacante" },
                     { id: "Anby",  rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Sumoboo", imagen: "https://tse4.mm.bing.net/th/id/OIP.YzWVubEGMCCGPuP17_8EDwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" }
+                bangboo: { nombre: "Sumoboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole05.png" }
             },
             {
                 nombre: "Equipo Anómalo de Sunna",
@@ -47,33 +47,33 @@ const BD_Builds = {
                     { id: "Aria",   rol: "Anomalo" },
                     { id: "Ukinami Yuzuha", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Biggest Fan", imagen: "https://static.icy-veins.com/images/zenless-zone-zero/bangboo/biggest-fan.webp" },
+                bangboo: { nombre: "Biggest Fan", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole46.png" },
             }
         ]
     },
 
     "Ellen": {
         buildPremium: {
-            wengine: { nombre: "Deep Sea Visitor", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Deep-Sea-Visitor.webp" },
+            wengine: { nombre: "Deep Sea Visitor", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1191.png" },
             altWengines: [
-                { nombre: "The Brimstone", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-S-Rank-The-Brimstone.webp" },
-                { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" }
+                { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" },
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
             ],
             discSet: [
-                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitPolarMetal_S.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitWoodpeckerElectro_S.png" }
+                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPolarMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Hielo", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Perforación"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [
-                { nombre: "Street Superstar", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Street-Superstar.webp" }
+                { nombre: "Street Superstar", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_01.png" }
             ],
             discSet: [
-                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitPolarMetal_S.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitWoodpeckerElectro_S.png" }
+                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPolarMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Hielo", 4: "Prob. Crítico" },
             substats: ["ATQ%", "Prob. Crítico", "Daño Crítico"]
@@ -86,7 +86,7 @@ const BD_Builds = {
                     { id: "Lycaon", rol: "Aturdidor" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             },
             {
                 nombre: "Equipo F2P de Ellen",
@@ -95,31 +95,31 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Penguinboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_02.png" }
+                bangboo: { nombre: "Penguinboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole12.png" }
             }
         ]
     },
 
     "Zhu Yuan": {
         buildPremium: {
-            wengine: { nombre: "Riot Suppressor Mark VI", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-S-Rank-Riot-Suppressor-Mark-VI-1.webp" },
+            wengine: { nombre: "Riot Suppressor Mark VI", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1241.png" },
             altWengines: [
-                { nombre: "The Brimstone", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-S-Rank-The-Brimstone.webp" },
-                { nombre: "Starlight Engine", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Starlight-Engine.webp" }
+                { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" },
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
             ],
             discSet: [
-                { nombre: "Chaotic Metal", piezas: 4, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Chaos-Metal.webp" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitWoodpeckerElectro_S.png" }
+                { nombre: "Chaotic Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Éter", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Starlight-Engine.webp" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Chaotic Metal", piezas: 4, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Chaos-Metal.webp" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_125x107/images/ItemSuitWoodpeckerElectro_S.png" }
+                { nombre: "Chaotic Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Éter", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
@@ -132,7 +132,7 @@ const BD_Builds = {
                     { id: "Dialyn", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_05.png" }
+                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole20.png" }
             },
             {
                 nombre: "Equipo F2P de Zhu Yuan",
@@ -141,33 +141,33 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_01.png" }
+                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole13.png" }
             }
         ]
     },
 
     "Jane Doe": {
         buildPremium: {
-            wengine: { nombre: "Sharpened Stinger", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/08/ZZZ-Asset-Icon-Portrait-Round-Agent-S-Rank-5-Star-Sharpened-Stinger-01.webp" },
+            wengine: { nombre: "Sharpened Stinger", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1261.png" },
             altWengines: [
-                { nombre: "Weeping Gemini", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Weeping-Gemini.webp" },
-                { nombre: "Roaring Ride", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Roaring-Ride.webp" }
+                { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
+                { nombre: "Roaring Ride", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1281.png" }
             ],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://techwiser.com/wp-content/uploads/2025/08/Drive_Disc_Fanged_Metal_S.webp" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zenless-builds.com/wp-content/uploads/freedom-blues.webp" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño Físico / ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Weeping-Gemini.webp" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [
-                { nombre: "Rainforest Gourmet", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Street-Rainforest-Gourmet.webp" }
+                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_03.png" }
             ],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://techwiser.com/wp-content/uploads/2025/08/Drive_Disc_Fanged_Metal_S.webp" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zenless-builds.com/wp-content/uploads/freedom-blues.webp" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -180,7 +180,7 @@ const BD_Builds = {
                     { id: "Ukinami Yuzuha", rol: "Auxiliar" },
                     { id: "Seth", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Officer Cui", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_08.png" }
+                bangboo: { nombre: "Officer Cui", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole25.png" }
             },
             {
                 nombre: "Equipo F2P de Jane Doe",
@@ -189,31 +189,31 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_01.png" }
+                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole13.png" }
             }
         ]
     },
 
     "Ukinami Yuzuha": {
                 buildPremium: {
-            wengine: { nombre: "Metanukimorphosis", imagen: "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/07/16/98205622/2a47f6fd4b15e1897adb1bdc3bfbf136_6999958053631540169.png" },
+            wengine: { nombre: "Metanukimorphosis", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1411.png" },
             altWengines: [
                 { nombre: "Weeping Cradle", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1211.png" },
-                { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" }
+                { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" }
             ],
             discSet: [
-                { nombre: "Freedom Blues", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Freedom-Blues-1.webp" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://olimg.3dmgame.com/uploads/images/raiders/2024/0702/1719898621374.png" }
+                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Maestría de Anomalía"]
         },
         buildF2P: {
-            wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
+            wengine: { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Freedom Blues", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Freedom-Blues-1.webp" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://olimg.3dmgame.com/uploads/images/raiders/2024/0702/1719898621374.png" }
+                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Maestría de Anomalía"]
@@ -227,7 +227,7 @@ const BD_Builds = {
                     { id: "Burnice", rol: "Anomalo" },
                     { id: "Caesar", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             },
             {
                 nombre: "Equipo Anomalia fisica",
@@ -236,30 +236,30 @@ const BD_Builds = {
                     { id: "Jane Doe", rol: "Anomalo" },
                     { id: "Alice Thymefield", rol: "Anomalo" }
                 ],
-                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_05.png" }
+                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole11.png" }
             }
         ]
     },
 
     "Promeia": {
         buildPremium: {
-            wengine: { nombre: "Frostfall Sickle", imagen: "https://cdn.gachabase.net/zzz/assets/a89f378b68ac92a832dc6e07e799f1cd.png" },
+            wengine: { nombre: "Frostfall Sickle", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1541.png" },
             altWengines: [
-                { nombre: "Weeping Gemini", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Weeping-Gemini.webp" }
+                { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" }
             ],
             discSet: [
-                { nombre: "Notes From the Chained", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33834-item_icon.webp" },
-                { nombre: "Phaethon's Melody", piezas: 2, imagen: "https://tse3.mm.bing.net/th/id/OIP.QpWg0ZFp6560j-jNxVTE_wAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" }
+                { nombre: "Notes From the Chained", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitNotesFromtheChained.png" },
+                { nombre: "Phaethon's Melody", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSavior.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño de Hielo / ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Weeping-Gemini.webp" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Notes From the Chained", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33834-item_icon.webp" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Freedom-Blues-1.webp" }
+                { nombre: "Notes From the Chained", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitNotesFromtheChained.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -272,7 +272,7 @@ const BD_Builds = {
                     { id: "Ukinami Yuzuha", rol: "Auxiliar" },
                     { id: "Zhao", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             },
             {
                 nombre: "Equipo F2P de Promeia",
@@ -281,30 +281,30 @@ const BD_Builds = {
                     { id: "Lycaon", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Penguinboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_02.png" }
+                bangboo: { nombre: "Penguinboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole12.png" }
             }
         ]
     },
 
     "Zhao": {
         buildPremium: {
-            wengine: { nombre: "Half-Sugar Bunny", imagen: "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2026/01/13/98205622/aed19b317aadc31b114c01bdc0d893f8_5040453299701902872.png" },
+            wengine: { nombre: "Half-Sugar Bunny", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1341.png" },
             altWengines: [
-                { nombre: "Original Transmorpher", imagen: "https://www.topuplive.com/upload/Weapon_A_Common_07.webp" }
+                { nombre: "Original Transmorpher", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_07.png" }
             ],
             discSet: [
-                { nombre: "Astral Voice", piezas: 4, imagen: "https://techwiser.com/wp-content/uploads/2025/06/1-25.webp" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.senpailife.com/wp-content/uploads/2023/11/ZZZ-Asset-Icon-Drive-Disc-Swing-Jazz.webp" }
+                { nombre: "Astral Voice", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitAstralVoice.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
             ],
             mainStats: { 6: "Vida%", 5: "Vida%", 4: "Vida%" },
             substats: ["Vida%", "Vida Plana", "Regen. de Energía"]
         },
         buildF2P: {
-            wengine: { nombre: "Original Transmorpher", imagen: "https://www.topuplive.com/upload/Weapon_A_Common_07.webp" },
+            wengine: { nombre: "Original Transmorpher", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_07.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Astral Voice", piezas: 4, imagen: "https://techwiser.com/wp-content/uploads/2025/06/1-25.webp" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.senpailife.com/wp-content/uploads/2023/11/ZZZ-Asset-Icon-Drive-Disc-Swing-Jazz.webp" }
+                { nombre: "Astral Voice", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitAstralVoice.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
             ],
             mainStats: { 6: "Vida%", 5: "Vida%", 4: "Vida%" },
             substats: ["Vida%", "Vida Plana"]
@@ -317,7 +317,7 @@ const BD_Builds = {
                     { id: "Ye Shunguang", rol: "Atacante" },
                     { id: "Sunna", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sprout", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_07.png" }
+                bangboo: { nombre: "Sprout", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole43.png" }
             },
             {
                 nombre: "Escuadrón Victoria Hielo (F2P)",
@@ -326,31 +326,31 @@ const BD_Builds = {
                     { id: "Ellen", rol: "Atacante" },
                     { id: "Lycaon", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             }
         ]
     },
 
     "Dialyn": {
         buildPremium: {
-            wengine: { nombre: "Yesterday Calls", imagen: "https://genshinlab.com/wp-content/uploads/Yesterday-Calls.webp" },
+            wengine: { nombre: "Yesterday Calls", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1481.png" },
             altWengines: [
-                { nombre: "Hellfire Gears", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Hellfire-Gears.webp" },
-                { nombre: "Precious Fossilized Core", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Precious-Fossilized-Core.webp" }
+                { nombre: "Hellfire Gears", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1101.png" },
+                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_06.png" }
             ],
             discSet: [
-                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33242-item_icon.webp" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Woodpecker-Electro.webp" }
+                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitKingoftheSummit.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "Impacto", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Precious Fossilized Core", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Precious-Fossilized-Core.webp" },
+            wengine: { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_06.png" },
             altWengines: [],
             discSet: [
-                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33242-item_icon.webp" },
-                { nombre: "Shockstar Disco", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Shockstar-Disco.webp" }
+                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitKingoftheSummit.png" },
+                { nombre: "Shockstar Disco", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "Impacto" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
@@ -363,7 +363,7 @@ const BD_Builds = {
                     { id: "Yixuan", rol: "Ruptura" },
                     { id: "Pan Yinhu", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_01.png" }
+                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole13.png" }
             },
             {
                 nombre: "Equipo Ye Shunguang",
@@ -372,31 +372,31 @@ const BD_Builds = {
                     { id: "Ye Shunguang", rol: "Atacante" },
                     { id: "Sunna", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sprout", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_07.png" }
+                bangboo: { nombre: "Sprout", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole43.png" }
             }
         ]
     },
 
     "Ye Shunguang": {
         buildPremium: {
-            wengine: { nombre: "Cloudcleave Radiance", imagen: "https://genshinlab.com/wp-content/uploads/Cloudcleave-Radiance.webp" },
+            wengine: { nombre: "Cloudcleave Radiance", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1431.png" },
             altWengines: [
-                { nombre: "The Brimstone", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-S-Rank-The-Brimstone.webp" },
-                { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" }
+                { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" },
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
             ],
             discSet: [
-                { nombre: "White Water Ballad", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33526-item_icon.webp" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Woodpecker-Electro.webp" }
+                { nombre: "White Water Ballad", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWhiteWaterBallad.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Físico", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Perforación"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Puffer Electro", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Puffer-Electro.webp" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Woodpecker-Electro.webp" }
+                { nombre: "Puffer Electro", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPufferElectro.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Físico", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "ATQ%", "Daño Crítico"]
@@ -409,7 +409,7 @@ const BD_Builds = {
                     { id: "Zhao", rol: "Defensor" },
                     { id: "Sunna", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sprout", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_07.png" }
+                bangboo: { nombre: "Sprout", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole43.png" }
             },
             {
                 nombre: "Equipo F2P de Ye Shunguang",
@@ -418,30 +418,30 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_01.png" }
+                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole13.png" }
             }
         ]
     },
 
     "Yixuan": {
         buildPremium: {
-            wengine: { nombre: "Qingming Birdcage", imagen: "https://sunderarmor.com/ZZZ/Engine/qingming_birdcage.png" },
+            wengine: { nombre: "Qingming Birdcage", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1371.png" },
             altWengines: [
-                { nombre: "Puzzle Sphere", imagen: "https://www.u7buy.com/blog/wp-content/uploads/puzzle-sphere.webp" }
+                { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_12.png" }
             ],
             discSet: [
-                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33144-item_icon.webp" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Woodpecker-Electro.webp" }
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "Vida%", 5: "Vida%", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "Vida%", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Puzzle Sphere", imagen: "https://www.u7buy.com/blog/wp-content/uploads/puzzle-sphere.webp" },
+            wengine: { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_12.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.honeyhunterworld.com/img/item/33144-item_icon.webp" },
-                { nombre: "Branch & Blade Song", piezas: 2, imagen: "https://tse1.mm.bing.net/th/id/OIP.w74A8Kfefe6vkhfKPKjkKgAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" }
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" },
+                { nombre: "Branch & Blade Song", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitBranch-BladeSong.png" }
             ],
             mainStats: { 6: "Vida%", 5: "Vida%", 4: "Prob. Crítico" },
             substats: ["Vida%", "Prob. Crítico", "Daño Crítico"]
@@ -454,7 +454,7 @@ const BD_Builds = {
                     { id: "Pan Yinhu", rol: "Defensor" },
                     { id: "Ju Fufu", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Exploreboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_06.png" }
+                bangboo: { nombre: "Exploreboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole06.png" }
             },
             {
                 nombre: "Equipo F2P de Yixuan",
@@ -463,31 +463,31 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_01.png" }
+                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole13.png" }
             }
         ]
     },
 
     "Ju Fufu": {
         buildPremium: {
-            wengine: { nombre: "Roaring Fur-nace", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_20.png" },
+            wengine: { nombre: "Roaring Fur-nace", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1391.png" },
             altWengines: [
-                { nombre: "Hellfire Gears", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_04.png" },
-                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" }
+                { nombre: "Hellfire Gears", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1101.png" },
+                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_06.png" }
             ],
             discSet: [
-                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_02.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitKingoftheSummit.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "Prob. Crítico" },
             substats: ["ATQ%", "Prob. Crítico", "Daño Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" },
+            wengine: { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_06.png" },
             altWengines: [],
             discSet: [
-                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_02.png" },
-                { nombre: "Shockstar Disco", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" }
+                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitKingoftheSummit.png" },
+                { nombre: "Shockstar Disco", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "ATQ%" },
             substats: ["Impacto", "ATQ%"]
@@ -500,7 +500,7 @@ const BD_Builds = {
                     { id: "Zhu Yuan", rol: "Atacante" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_05.png" }
+                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole20.png" }
             },
             {
                 nombre: "Equipo F2P de Ju Fufu",
@@ -509,31 +509,31 @@ const BD_Builds = {
                     { id: "Billy", rol: "Atacante" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sumoboo", imagen: "https://tse4.mm.bing.net/th/id/OIP.YzWVubEGMCCGPuP17_8EDwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" }
+                bangboo: { nombre: "Sumoboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole05.png" }
             }
         ]
     },
 
     "Pan Yinhu": {
         buildPremium: {
-            wengine: { nombre: "Tremor Trigram Vessel", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_09.png" },
+            wengine: { nombre: "Tremor Trigram Vessel", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1421.png" },
             altWengines: [
-                { nombre: "Spring Embrace", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_11.png" },
-                { nombre: "Reel Projector", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_10.png" }
+                { nombre: "Spring Embrace", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_11.png" },
+                { nombre: "Reel Projector", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_16.png" }
             ],
             discSet: [
-                { nombre: "Astral Voice", piezas: 4, imagen: "https://techwiser.com/wp-content/uploads/2025/06/1-25.webp" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" }
+                { nombre: "Astral Voice", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitAstralVoice.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
             ],
             mainStats: { 6: "Regen. de Energía / ATQ", 5: "ATQ", 4: "ATQ" },
             substats: ["ATQ", "Prob. de Golpe Crítico", "Daño Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Spring Embrace", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_11.png" },
+            wengine: { nombre: "Spring Embrace", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_11.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Astral Voice", piezas: 2, imagen: "https://techwiser.com/wp-content/uploads/2025/06/1-25.webp" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Astral Voice", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitAstralVoice.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ", 4: "ATQ" },
             substats: ["ATQ", "Regen. de Energía"]
@@ -546,7 +546,7 @@ const BD_Builds = {
                     { id: "Soldier 11", rol: "Atacante" },
                     { id: "Lighter", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             },
             {
                 nombre: "Muralla Yunkui - Alterno",
@@ -555,30 +555,30 @@ const BD_Builds = {
                     { id: "Pan Yinhu", rol: "Defensor" },
                     { id: "Lucy", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Devilboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_08.png" }
+                bangboo: { nombre: "Devilboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole14.png" }
             }
         ]
     },
 
     "Nangong Yu": {
         buildPremium: {
-            wengine: { nombre: "Angelic Chord", imagen: "https://placehold.co/100x100?text=W-Engine+Nangong" },
+            wengine: { nombre: "Neon Fantasies", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1511.png" },
             altWengines: [
-                { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_06.png" }
+                { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1141.png" }
             ],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "Daño de Éter", 4: "Prob. Crítico" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_04.png" },
+            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1011.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "ATQ%" },
             substats: ["Impacto", "ATQ%"]
@@ -591,7 +591,7 @@ const BD_Builds = {
                     { id: "Aria", rol: "Anomalo" },
                     { id: "Sunna", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_05.png" }
+                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole20.png" }
             },
             {
                 nombre: "Anomalía Disorder (Miyabi)",
@@ -600,30 +600,30 @@ const BD_Builds = {
                     { id: "Miyabi", rol: "Anomalo" },
                     { id: "Ukinami Yuzuha", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             }
         ]
     },
 
     "Aria": {
         buildPremium: {
-            wengine: { nombre: "Vocal Synthesizer", imagen: "https://placehold.co/100x100?text=W-Engine+Aria" },
+            wengine: { nombre: "Angel in the Shell", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1501.png" },
             altWengines: [
-                { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" }
+                { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" }
             ],
             discSet: [
-                { nombre: "Chaotic Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Chaotic Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño de Éter", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Perforación"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" },
-                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" }
+                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" },
+                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosMetal.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -636,7 +636,7 @@ const BD_Builds = {
                     { id: "Jane Doe", rol: "Anomalo" },
                     { id: "Seth", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Officer Cui", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_08.png" }
+                bangboo: { nombre: "Officer Cui", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole25.png" }
             },
             {
                 nombre: "Equipo F2P de Aria",
@@ -645,30 +645,30 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_05.png" }
+                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole11.png" }
             }
         ]
     },
 
     "Cissia": {
         buildPremium: {
-            wengine: { nombre: "Serpentine Seeker", imagen: "https://placehold.co/100x100?text=W-Engine+Cissia" },
+            wengine: { nombre: "Serpentine Seeker", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1521.png" },
             altWengines: [
-                { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_01.png" }
+                { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" }
             ],
             discSet: [
-                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" }
+                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitDawnsBloom.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
             ],
             mainStats: { 6: "Regen. de Energía / ATQ%", 5: "Daño Eléctrico", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Regen. de Energía"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" }
+                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitDawnsBloom.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Eléctrico", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
@@ -681,7 +681,7 @@ const BD_Builds = {
                     { id: "Trigger", rol: "Aturdidor" },
                     { id: "Rina", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             },
             {
                 nombre: "Equipo F2P de Cissia",
@@ -690,30 +690,30 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             }
         ]
     },
 
     "Pyrois": {
         buildPremium: {
-            wengine: { nombre: "Sol Exuvia", imagen: "https://placehold.co/100x100?text=W-Engine+Pyrois" },
+            wengine: { nombre: "Sol Exuvia", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_Common_04.png" },
             altWengines: [
-                { nombre: "Riot Suppressor Mark VI", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_12.png" }
+                { nombre: "Riot Suppressor Mark VI", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1241.png" }
             ],
             discSet: [
-                { nombre: "The Sky Ablaze", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "The Sky Ablaze", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitTheSkyAblaze.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Éter", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Perforación"]
         },
         buildF2P: {
-            wengine: { nombre: "Sol Exuvia", imagen: "https://placehold.co/100x100?text=W-Engine+Pyrois" },
+            wengine: { nombre: "Sol Exuvia", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "The Sky Ablaze", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "The Sky Ablaze", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitTheSkyAblaze.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Éter", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
@@ -726,7 +726,7 @@ const BD_Builds = {
                     { id: "Dialyn", rol: "Aturdidor" },
                     { id: "Sunna", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_01.png" }
+                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole13.png" }
             },
             {
                 nombre: "Red Phaethon (F2P)",
@@ -735,7 +735,7 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_05.png" }
+                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole20.png" }
             }
         ]
     },
@@ -746,28 +746,28 @@ const BD_Builds = {
 
     "Nekomata": {
         buildPremium: {
-            wengine: { nombre: "Steel Cushion", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Steel-Cushion.webp" },
+            wengine: { nombre: "Steel Cushion", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1021.png" },
             altWengines: [
-                { nombre: "The Brimstone", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-S-Rank-The-Brimstone.webp" },
-                { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" },
-                { nombre: "Street Superstar", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Street-Superstar.webp" },
-                { nombre: "Cannon Rotor", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Cannon-Rotor.webp" }
+                { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" },
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
+                { nombre: "Street Superstar", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_01.png" },
+                { nombre: "Cannon Rotor", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_Common_01.png" }
             ],
             discSet: [
-                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://genshinlab.com/wp-content/uploads/Dawns-Bloom.webp" },
-                { nombre: "Fanged Metal", piezas: 2, imagen: "https://gamebrott.com/wp-content/uploads/2025/01/2-1.webp" }
+                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitDawnsBloom.png" },
+                { nombre: "Fanged Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" }
             ],
             mainStats: { 6: "ATQ", 5: "Daño Físico / Perforación", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Daño Crítico", "Prob. Crítico", "ATQ%", "Perforación"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [
-                { nombre: "Street Superstar", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Street-Superstar.webp" }
+                { nombre: "Street Superstar", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_01.png" }
             ],
             discSet: [
-                { nombre: "Puffer Electro", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Puffer-Electro.webp" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.senpailife.com/wp-content/uploads/2023/11/ZZZ-Asset-Icon-Drive-Disc-Woodpecker-Electro.webp" }
+                { nombre: "Puffer Electro", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPufferElectro.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ", 5: "Daño Físico / Perforación", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
@@ -780,7 +780,7 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Avocaboo", imagen: "https://th.bing.com/th/id/R.c86fc72859dac08d7afaa1d187c7279d?rik=W3URFY6Ds35S6Q&riu=http%3a%2f%2fzzz.gg%2f_ipx%2fh_400%26q_70%2fimages%2fBangbooGarageRole03.png&ehk=GPLQ86q9MVl0dmqD9Yd9pgokGeUyNhI3OYPguIkiimA%3d&risl=&pid=ImgRaw&r=0" }
+                bangboo: { nombre: "Avocaboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole03.png" }
             },
             {
                 nombre: "Equipo Premium de Nekomata",
@@ -789,30 +789,30 @@ const BD_Builds = {
                     { id: "Dialyn", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Bangvolver", imagen: "https://upload-bbs.miyoushe.com/upload/2024/07/22/362180328/381b6eeef7652f258e9bd5e9b90bd14e_5111638132070431066.png?x-oss-process=image/resize,s_600/quality,q_80/auto-orient,0/interlace,1/format,png" }
+                bangboo: { nombre: "Bangvolver", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole23.png" }
             }
         ]
     },
 
     "Anby": {
         buildPremium: {
-            wengine: { nombre: "The Restrained", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/The-Restrained.webp" },
+            wengine: { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1141.png" },
             altWengines: [
-                { nombre: "Demara Battery Mark II", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Demara-Battery-Mark-II.webp" }
+                { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1011.png" }
             ],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Shockstar-Disco.webp" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Thunder-Metal.webp" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "Prob. Crítico" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Demara-Battery-Mark-II.webp" },
+            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1011.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Shockstar-Disco.webp" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Thunder-Metal.webp" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "ATQ%" },
             substats: ["Impacto", "ATQ%"]
@@ -825,7 +825,7 @@ const BD_Builds = {
                     { id: "Billy", rol: "Atacante" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://gd-hbimg.huaban.com/50dd1ba53ecc76131532212600c5dc57f4ad370e21b0b-KJo8xd_fw658webp" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             },
             {
                 nombre: "Electro Apoyo",
@@ -834,30 +834,30 @@ const BD_Builds = {
                     { id: "Grace", rol: "Anomalo" },
                     { id: "Rina", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://gd-hbimg.huaban.com/50dd1ba53ecc76131532212600c5dc57f4ad370e21b0b-KJo8xd_fw658webp" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             }
         ]
     },
 
     "Nicole": {
         buildPremium: {
-            wengine: { nombre: "The vault", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-The-Vault.webp" },
+            wengine: { nombre: "The Vault", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1031.png" },
             altWengines: [
-                { nombre: "Unfettered Game Ball", imagen: "https://zzz.senpailife.com/wp-content/uploads/2024/07/ZZZ-Asset-Splash-Artwork-WEngine-A-Rank-Game-Start.webp" }
+                { nombre: "Unfettered Game Ball", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_Common_02.png" }
             ],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.senpailife.com/wp-content/uploads/2023/11/ZZZ-Asset-Icon-Drive-Disc-Swing-Jazz.webp" },
-                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Chaos-Metal.webp" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosMetal.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
+            wengine: { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.senpailife.com/wp-content/uploads/2023/11/ZZZ-Asset-Icon-Drive-Disc-Swing-Jazz.webp" },
-                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Chaos-Metal.webp" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosMetal.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía"]
@@ -870,7 +870,7 @@ const BD_Builds = {
                     { id: "Zhu Yuan", rol: "Atacante" },
                     { id: "Qingyi", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_05.png" }
+                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole20.png" }
             },
             {
                 nombre: "Soporte Felino",
@@ -879,30 +879,30 @@ const BD_Builds = {
                     { id: "Nekomata", rol: "Atacante" },
                     { id: "Pulchra", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_05.png" }
+                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole11.png" }
             }
         ]
     },
 
     "Billy": {
         buildPremium: {
-            wengine: { nombre: "Starlight Engine Replica", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine-Replica.webp" },
+            wengine: { nombre: "Starlight Engine Replica", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1081.png" },
             altWengines: [
-                { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" }
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
             ],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Disk-Drive-Fanged-Metal-1.webp" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Woodpecker-Electro.webp" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Físico", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Starlight-Engine.webp" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://wotpack.ru/wp-content/uploads/2024/07/Disk-Drive-Fanged-Metal-1.webp" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zenlesslab.com/wp-content/uploads/2024/01/Woodpecker-Electro.webp" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Físico", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "ATQ%", "Daño Crítico"]
@@ -915,7 +915,7 @@ const BD_Builds = {
                     { id: "Caesar", rol: "Defensor" },
                     { id: "Lucy", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_05.png" }
+                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole11.png" }
             },
             {
                 nombre: "Duo de Éter",
@@ -924,30 +924,30 @@ const BD_Builds = {
                     { id: "Aria", rol: "Anomalo" },
                     { id: "Sunna", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Devilboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_08.png" }
+                bangboo: { nombre: "Devilboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole14.png" }
             }
         ]
     },
 
     "Lycaon": {
         buildPremium: {
-            wengine: { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_06.png" },
+            wengine: { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1141.png" },
             altWengines: [
-                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" }
+                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_06.png" }
             ],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Polar Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ice_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Polar Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPolarMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "Daño de Hielo", 4: "Prob. Crítico" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_04.png" },
+            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1011.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Polar Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ice_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Polar Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPolarMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "ATQ%" },
             substats: ["Impacto", "ATQ%"]
@@ -960,7 +960,7 @@ const BD_Builds = {
                     { id: "Ellen", rol: "Atacante" },
                     { id: "Rina", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             },
             {
                 nombre: "Hielo F2P",
@@ -969,30 +969,30 @@ const BD_Builds = {
                     { id: "Corin", rol: "Atacante" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             }
         ]
     },
 
     "Rina": {
         buildPremium: {
-            wengine: { nombre: "Weeping Cradle", imagen: "https://mintparm.jp/zenlesszonezero/wp-content/uploads/2024/09/Weeping-Cradle.webp" },
+            wengine: { nombre: "Weeping Cradle", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1211.png" },
             altWengines: [
-                { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" }
+                { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" }
             ],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
+            wengine: { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía"]
@@ -1005,7 +1005,7 @@ const BD_Builds = {
                     { id: "Grace", rol: "Anomalo" },
                     { id: "Anton", rol: "Atacante" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             },
             {
                 nombre: "Escuadrón Obol",
@@ -1014,30 +1014,30 @@ const BD_Builds = {
                     { id: "Soldier 11", rol: "Atacante" },
                     { id: "Trigger", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             }
         ]
     },
 
     "Corin": {
         buildPremium: {
-            wengine: { nombre: "Steel Cushion", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_02.png" },
+            wengine: { nombre: "Steel Cushion", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1021.png" },
             altWengines: [
-                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" }
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
             ],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Físico", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Físico", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "ATQ%", "Daño Crítico"]
@@ -1050,7 +1050,7 @@ const BD_Builds = {
                     { id: "Lycaon", rol: "Aturdidor" },
                     { id: "Rina", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_01.png" }
+                bangboo: { nombre: "Amillion", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole13.png" }
             },
             {
                 nombre: "Equipo F2P de Corin",
@@ -1059,30 +1059,30 @@ const BD_Builds = {
                     { id: "Pulchra", rol: "Aturdidor" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             }
         ]
     },
 
     "Grace": {
         buildPremium: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [
-                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_10.png" }
+                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_03.png" }
             ],
             discSet: [
-                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño Eléctrico", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -1095,7 +1095,7 @@ const BD_Builds = {
                     { id: "Anton", rol: "Atacante" },
                     { id: "Koleda", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             },
             {
                 nombre: "Anomalía Eléctrica",
@@ -1104,30 +1104,30 @@ const BD_Builds = {
                     { id: "Nangong Yu", rol: "Aturdidor" },
                     { id: "Ukinami Yuzuha", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             }
         ]
     },
 
     "Koleda": {
         buildPremium: {
-            wengine: { nombre: "Hellfire Gears", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_04.png" },
+            wengine: { nombre: "Hellfire Gears", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1101.png" },
             altWengines: [
-                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" }
+                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_06.png" }
             ],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "Daño de Fuego", 4: "Prob. Crítico" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_04.png" },
+            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1011.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "ATQ%" },
             substats: ["Impacto", "ATQ%"]
@@ -1140,7 +1140,7 @@ const BD_Builds = {
                     { id: "Grace", rol: "Anomalo" },
                     { id: "Ben", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             },
             {
                 nombre: "Trio Belobog",
@@ -1149,30 +1149,30 @@ const BD_Builds = {
                     { id: "Ben", rol: "Defensor" },
                     { id: "Soldier 11", rol: "Atacante" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             }
         ]
     },
 
     "Anton": {
         buildPremium: {
-            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_01.png" },
+            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" },
             altWengines: [
-                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" }
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
             ],
             discSet: [
-                { nombre: "Thunder Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Thunder Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Eléctrico", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Thunder Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Thunder Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Eléctrico", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "ATQ%", "Daño Crítico"]
@@ -1185,7 +1185,7 @@ const BD_Builds = {
                     { id: "Yanagi", rol: "Anomalo" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             },
             {
                 nombre: "Equipo F2P de Anton",
@@ -1194,30 +1194,30 @@ const BD_Builds = {
                     { id: "Anby", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             }
         ]
     },
 
     "Ben": {
         buildPremium: {
-            wengine: { nombre: "Big Cylinder", imagen: "https://placehold.co/100x100?text=W-Engine+Ben" },
+            wengine: { nombre: "Big Cylinder", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1121.png" },
             altWengines: [
-                { nombre: "Spring Embrace", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_11.png" }
+                { nombre: "Spring Embrace", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_11.png" }
             ],
             discSet: [
-                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_DEF_01.png" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" }
+                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSoulRock.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
             ],
             mainStats: { 6: "DEF%", 5: "DEF%", 4: "DEF%" },
             substats: ["DEF%", "Vida%", "Regen. de Energía"]
         },
         buildF2P: {
-            wengine: { nombre: "Spring Embrace", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_11.png" },
+            wengine: { nombre: "Spring Embrace", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_11.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_DEF_01.png" },
-                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" }
+                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSoulRock.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
             ],
             mainStats: { 6: "DEF%", 5: "DEF%", 4: "DEF%" },
             substats: ["DEF%", "Vida%"]
@@ -1230,7 +1230,7 @@ const BD_Builds = {
                     { id: "Corin", rol: "Atacante" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             },
             {
                 nombre: "Belobog Híbrido",
@@ -1239,30 +1239,30 @@ const BD_Builds = {
                     { id: "Koleda", rol: "Aturdidor" },
                     { id: "Ellen", rol: "Atacante" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             }
         ]
     },
 
     "Soukaku": {
         buildPremium: {
-            wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
+            wengine: { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" },
             altWengines: [
-                { nombre: "Weeping Cradle", imagen: "https://mintparm.jp/zenlesszonezero/wp-content/uploads/2024/09/Weeping-Cradle.webp" }
+                { nombre: "Weeping Cradle", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1211.png" }
             ],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Polar Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ice_01.png" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Polar Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPolarMetal.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
+            wengine: { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Polar Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ice_01.png" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Polar Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPolarMetal.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía"]
@@ -1275,7 +1275,7 @@ const BD_Builds = {
                     { id: "Ellen", rol: "Atacante" },
                     { id: "Anby", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             },
             {
                 nombre: "Monohielo Victoria",
@@ -1284,30 +1284,30 @@ const BD_Builds = {
                     { id: "Lycaon", rol: "Aturdidor" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             }
         ]
     },
 
     "Yanagi": {
         buildPremium: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [
-                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_10.png" }
+                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_03.png" }
             ],
             discSet: [
-                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño Eléctrico", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -1320,7 +1320,7 @@ const BD_Builds = {
                     { id: "Harumasa", rol: "Atacante" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             },
             {
                 nombre: "Anomalía Eléctrica Disorder",
@@ -1329,30 +1329,30 @@ const BD_Builds = {
                     { id: "Nangong Yu", rol: "Aturdidor" },
                     { id: "Ukinami Yuzuha", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             }
         ]
     },
 
     "Harumasa": {
         buildPremium: {
-            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_01.png" },
+            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" },
             altWengines: [
-                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" }
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
             ],
             discSet: [
-                { nombre: "Thunder Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Thunder Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Eléctrico", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Thunder Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Thunder Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño Eléctrico", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "ATQ%", "Daño Crítico"]
@@ -1365,7 +1365,7 @@ const BD_Builds = {
                     { id: "Qingyi", rol: "Aturdidor" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             },
             {
                 nombre: "Ofensiva con Aturdidor",
@@ -1374,30 +1374,30 @@ const BD_Builds = {
                     { id: "Qingyi", rol: "Aturdidor" },
                     { id: "Rina", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             }
         ]
     },
 
     "Miyabi": {
         buildPremium: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [
-                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_10.png" }
+                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_03.png" }
             ],
             discSet: [
-                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ice_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPolarMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño de Hielo", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ice_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Polar Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPolarMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -1410,7 +1410,7 @@ const BD_Builds = {
                     { id: "Yanagi", rol: "Anomalo" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             },
             {
                 nombre: "Equipo Burnice-Yuzuha",
@@ -1419,30 +1419,30 @@ const BD_Builds = {
                     { id: "Burnice", rol: "Anomalo" },
                     { id: "Ukinami Yuzuha", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             }
         ]
     },
 
     "Qingyi": {
         buildPremium: {
-            wengine: { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_06.png" },
+            wengine: { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1141.png" },
             altWengines: [
-                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" }
+                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_06.png" }
             ],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "Daño Eléctrico", 4: "Prob. Crítico" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_04.png" },
+            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1011.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "ATQ%" },
             substats: ["Impacto", "ATQ%"]
@@ -1455,7 +1455,7 @@ const BD_Builds = {
                     { id: "Zhu Yuan", rol: "Atacante" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             },
             {
                 nombre: "Nexo Eléctrico",
@@ -1464,30 +1464,30 @@ const BD_Builds = {
                     { id: "Zhu Yuan", rol: "Atacante" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             }
         ]
     },
 
     "Seth": {
         buildPremium: {
-            wengine: { nombre: "Tusks of Fury", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_14.png" },
+            wengine: { nombre: "Tusks of Fury", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1071.png" },
             altWengines: [
-                { nombre: "Bunny Band", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_07.png" }
+                { nombre: "Bunny Band", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_10.png" }
             ],
             discSet: [
-                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_DEF_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSoulRock.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "DEF%", 5: "DEF%", 4: "DEF%" },
             substats: ["DEF%", "Vida%", "Regen. de Energía"]
         },
         buildF2P: {
-            wengine: { nombre: "Bunny Band", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_07.png" },
+            wengine: { nombre: "Bunny Band", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_10.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_DEF_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSoulRock.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "DEF%", 5: "DEF%", 4: "DEF%" },
             substats: ["DEF%", "Vida%"]
@@ -1500,7 +1500,7 @@ const BD_Builds = {
                     { id: "Jane Doe", rol: "Anomalo" },
                     { id: "Qingyi", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Officer Cui", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_08.png" }
+                bangboo: { nombre: "Officer Cui", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole25.png" }
             },
             {
                 nombre: "Defensa Anómala",
@@ -1509,30 +1509,30 @@ const BD_Builds = {
                     { id: "Grace", rol: "Anomalo" },
                     { id: "Yanagi", rol: "Anomalo" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             }
         ]
     },
 
     "Lucy": {
         buildPremium: {
-            wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
+            wengine: { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" },
             altWengines: [
-                { nombre: "Weeping Cradle", imagen: "https://mintparm.jp/zenlesszonezero/wp-content/uploads/2024/09/Weeping-Cradle.webp" }
+                { nombre: "Weeping Cradle", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1211.png" }
             ],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
+            wengine: { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía"]
@@ -1545,7 +1545,7 @@ const BD_Builds = {
                     { id: "Burnice", rol: "Anomalo" },
                     { id: "Piper", rol: "Anomalo" }
                 ],
-                bangboo: { nombre: "Bangboo de Combate", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_06.png" }
+                bangboo: { nombre: "Rocketboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole15.png" }
             },
             {
                 nombre: "Equipo Lucy-Soldier",
@@ -1554,30 +1554,30 @@ const BD_Builds = {
                     { id: "Soldier 11", rol: "Atacante" },
                     { id: "Lighter", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Bangboo de Combate", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_06.png" }
+                bangboo: { nombre: "Rocketboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole15.png" }
             }
         ]
     },
 
     "Piper": {
         buildPremium: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [
-                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_10.png" }
+                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_03.png" }
             ],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño Físico", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -1590,7 +1590,7 @@ const BD_Builds = {
                     { id: "Burnice", rol: "Anomalo" },
                     { id: "Lucy", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_05.png" }
+                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole11.png" }
             },
             {
                 nombre: "Piper y los Belobog",
@@ -1599,30 +1599,30 @@ const BD_Builds = {
                     { id: "Koleda", rol: "Aturdidor" },
                     { id: "Ben", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             }
         ]
     },
 
     "Burnice": {
         buildPremium: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [
-                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_10.png" }
+                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_03.png" }
             ],
             discSet: [
-                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño de Fuego", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -1635,7 +1635,7 @@ const BD_Builds = {
                     { id: "Piper", rol: "Anomalo" },
                     { id: "Caesar", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             },
             {
                 nombre: "Fogata de Jane",
@@ -1644,30 +1644,30 @@ const BD_Builds = {
                     { id: "Jane Doe", rol: "Anomalo" },
                     { id: "Seth", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             }
         ]
     },
 
     "Caesar": {
         buildPremium: {
-            wengine: { nombre: "Tusks of Fury", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_14.png" },
+            wengine: { nombre: "Tusks of Fury", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1071.png" },
             altWengines: [
-                { nombre: "Bunny Band", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_07.png" }
+                { nombre: "Bunny Band", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_10.png" }
             ],
             discSet: [
-                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_DEF_01.png" },
-                { nombre: "Fanged Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" }
+                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSoulRock.png" },
+                { nombre: "Fanged Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" }
             ],
             mainStats: { 6: "DEF%", 5: "DEF%", 4: "DEF%" },
             substats: ["DEF%", "Vida%", "Regen. de Energía"]
         },
         buildF2P: {
-            wengine: { nombre: "Bunny Band", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_07.png" },
+            wengine: { nombre: "Bunny Band", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_10.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_DEF_01.png" },
-                { nombre: "Fanged Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" }
+                { nombre: "Soul Rock", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSoulRock.png" },
+                { nombre: "Fanged Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" }
             ],
             mainStats: { 6: "DEF%", 5: "DEF%", 4: "DEF%" },
             substats: ["DEF%", "Vida%"]
@@ -1680,7 +1680,7 @@ const BD_Builds = {
                     { id: "Burnice", rol: "Anomalo" },
                     { id: "Lucy", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Avocaboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_07.png" }
+                bangboo: { nombre: "Avocaboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole03.png" }
             },
             {
                 nombre: "Carretera Dorada",
@@ -1689,30 +1689,30 @@ const BD_Builds = {
                     { id: "Evelyn", rol: "Atacante" },
                     { id: "Astra Yao", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Avocaboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_07.png" }
+                bangboo: { nombre: "Avocaboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole03.png" }
             }
         ]
     },
 
     "Lighter": {
         buildPremium: {
-            wengine: { nombre: "Hellfire Gears", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_04.png" },
+            wengine: { nombre: "Hellfire Gears", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1101.png" },
             altWengines: [
-                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" }
+                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_06.png" }
             ],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "Daño de Fuego", 4: "Prob. Crítico" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_04.png" },
+            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1011.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Inferno Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "ATQ%" },
             substats: ["Impacto", "ATQ%"]
@@ -1725,7 +1725,7 @@ const BD_Builds = {
                     { id: "Burnice", rol: "Anomalo" },
                     { id: "Caesar", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             },
             {
                 nombre: "Lighter Hielo",
@@ -1734,30 +1734,30 @@ const BD_Builds = {
                     { id: "Ellen", rol: "Atacante" },
                     { id: "Soukaku", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_02.png" }
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
             }
         ]
     },
 
     "Pulchra": {
         buildPremium: {
-            wengine: { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_06.png" },
+            wengine: { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1141.png" },
             altWengines: [
-                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" }
+                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_06.png" }
             ],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Fanged Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Fanged Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "Daño Físico", 4: "Prob. Crítico" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_04.png" },
+            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1011.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Fanged Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Fanged Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "ATQ%" },
             substats: ["Impacto", "ATQ%"]
@@ -1770,7 +1770,7 @@ const BD_Builds = {
                     { id: "Nekomata", rol: "Atacante" },
                     { id: "Lucy", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_05.png" }
+                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole11.png" }
             },
             {
                 nombre: "Pulchra Triunfal",
@@ -1779,30 +1779,30 @@ const BD_Builds = {
                     { id: "Piper", rol: "Anomalo" },
                     { id: "Caesar", rol: "Defensor" }
                 ],
-                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_05.png" }
+                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole11.png" }
             }
         ]
     },
 
     "Astra Yao": {
         buildPremium: {
-            wengine: { nombre: "Weeping Cradle", imagen: "https://mintparm.jp/zenlesszonezero/wp-content/uploads/2024/09/Weeping-Cradle.webp" },
+            wengine: { nombre: "Weeping Cradle", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1211.png" },
             altWengines: [
-                { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" }
+                { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" }
             ],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosMetal.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Kaboom the Cannon", imagen: "https://www.korometa.com/wp-content/uploads/2024/07/kaboom-the-cannon.png" },
+            wengine: { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Energy_01.png" },
-                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Ether_01.png" }
+                { nombre: "Swing Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" },
+                { nombre: "Chaotic Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosMetal.png" }
             ],
             mainStats: { 6: "Regen. de Energía", 5: "ATQ%", 4: "ATQ%" },
             substats: ["ATQ%", "Regen. de Energía"]
@@ -1815,7 +1815,7 @@ const BD_Builds = {
                     { id: "Evelyn", rol: "Atacante" },
                     { id: "Nicole", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_05.png" }
+                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole20.png" }
             },
             {
                 nombre: "Estrella Trípode",
@@ -1824,30 +1824,30 @@ const BD_Builds = {
                     { id: "Evelyn", rol: "Atacante" },
                     { id: "Qingyi", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_05.png" }
+                bangboo: { nombre: "Resonaboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole20.png" }
             }
         ]
     },
 
     "Evelyn": {
         buildPremium: {
-            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_01.png" },
+            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" },
             altWengines: [
-                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" }
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
             ],
             discSet: [
-                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Fuego", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Fuego", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "ATQ%", "Daño Crítico"]
@@ -1860,30 +1860,30 @@ const BD_Builds = {
                     { id: "Astra Yao", rol: "Auxiliar" },
                     { id: "Koleda", rol: "Aturdidor" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             }
         ]
     },
 
     "Soldier 11": {
         buildPremium: {
-            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_01.png" },
+            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" },
             altWengines: [
-                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" }
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
             ],
             discSet: [
-                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Fuego", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Fuego", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "ATQ%", "Daño Crítico"]
@@ -1896,30 +1896,30 @@ const BD_Builds = {
                     { id: "Lighter", rol: "Aturdidor" },
                     { id: "Lucy", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             }
         ]
     },
 
     "Trigger": {
         buildPremium: {
-            wengine: { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_06.png" },
+            wengine: { nombre: "The Restrained", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1141.png" },
             altWengines: [
-                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_05.png" }
+                { nombre: "Precious Fossilized Core", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_06.png" }
             ],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "Daño Eléctrico", 4: "Prob. Crítico" },
             substats: ["Impacto", "ATQ%", "Prob. Crítico"]
         },
         buildF2P: {
-            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_04.png" },
+            wengine: { nombre: "Demara Battery Mark II", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1011.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Stun_01.png" },
-                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Electric_01.png" }
+                { nombre: "Shockstar Disco", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShockstarDisco.png" },
+                { nombre: "Thunder Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThunderMetal.png" }
             ],
             mainStats: { 6: "Impacto", 5: "ATQ%", 4: "ATQ%" },
             substats: ["Impacto", "ATQ%"]
@@ -1932,30 +1932,30 @@ const BD_Builds = {
                     { id: "Harumasa", rol: "Atacante" },
                     { id: "Rina", rol: "Auxiliar" }
                 ],
-                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_S_04.png" }
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
             }
         ]
     },
 
     "Orphie y Magus": {
         buildPremium: {
-            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_S_01.png" },
+            wengine: { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" },
             altWengines: [
-                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" }
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
             ],
             discSet: [
-                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Fuego", 4: "Prob. Crítico / Daño Crítico" },
             substats: ["Prob. Crítico", "Daño Crítico", "ATQ%"]
         },
         buildF2P: {
-            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_01.png" },
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Fire_01.png" },
-                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Crit_01.png" }
+                { nombre: "Inferno Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitInfernoMetal.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
             ],
             mainStats: { 6: "ATQ%", 5: "Daño de Fuego", 4: "Prob. Crítico" },
             substats: ["Prob. Crítico", "ATQ%", "Daño Crítico"]
@@ -1968,30 +1968,30 @@ const BD_Builds = {
                     { id: "Trigger", rol: "Aturdidor" },
                     { id: "Soldier 11", rol: "Atacante" }
                 ],
-                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_03.png" }
+                bangboo: { nombre: "Cryboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole02.png" }
             }
         ]
     },
 
     "Alice Thymefield": {
         buildPremium: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [
-                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_10.png" }
+                { nombre: "Rainforest Gourmet", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_03.png" }
             ],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "Daño Físico", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%", "Penetración"]
         },
         buildF2P: {
-            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Weapon_A_08.png" },
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
             altWengines: [],
             discSet: [
-                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Physical_01.png" },
-                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Equip_Anomaly_01.png" }
+                { nombre: "Fanged Metal", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFangedMetal.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
             ],
             mainStats: { 6: "Maestría de Anomalía", 5: "ATQ%", 4: "Prob. de Anomalía" },
             substats: ["Maestría de Anomalía", "ATQ%"]
@@ -2004,7 +2004,896 @@ const BD_Builds = {
                     { id: "Ukinami Yuzuha", rol: "Auxiliar" },
                     { id: "Promeia", rol: "Anomalo" }
                 ],
-                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/w_200&q_70/images/Bangboo_A_05.png" }
+                bangboo: { nombre: "Luckyboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole11.png" }
+            }
+        ]
+    },
+
+    "Soldier 0 Anby": {
+        buildPremium: {
+            wengine: { nombre: "Severed Innocence", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1381.png" },
+            altWengines: [
+                { nombre: "Cordis Germina", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1461.png" },
+                { nombre: "Marcato Desire", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_15.png" }
+            ],
+            discSet: [
+                { nombre: "Shadow Harmony", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShadow.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño Eléctrico / ATQ%", 6: "ATQ%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Marcato Desire", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_15.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "Shadow Harmony", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitShadow.png" },
+                { nombre: "Branch & Blade Song", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitBranch-BladeSong.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño Eléctrico / ATQ%", 6: "ATQ%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Réplicas",
+                miembros: [
+                    { id: "Soldier 0 Anby", rol: "Atacante" },
+                    { id: "Trigger", rol: "Aturdidor" },
+                    { id: "Orphie y Magus", rol: "Atacante" }
+                ],
+                bangboo: { nombre: "Mercury", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole38.png" }
+            },
+            {
+                nombre: "Apoyo de Calydon",
+                miembros: [
+                    { id: "Soldier 0 Anby", rol: "Atacante" },
+                    { id: "Pulchra", rol: "Aturdidor" },
+                    { id: "Lucy", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Red Moccus", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole26.png" }
+            }
+        ]
+    },
+
+    "Hugo": {
+        buildPremium: {
+            wengine: { nombre: "Myriad Eclipse", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1291.png" },
+            altWengines: [
+                { nombre: "Heartstring Nocturne", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1321.png" },
+                { nombre: "Marcato Desire", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_15.png" }
+            ],
+            discSet: [
+                { nombre: "Hormone Punk", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitHormonePunk.png" },
+                { nombre: "Polar Metal", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPolarMetal.png" }
+            ],
+            mainStats: { 4: "Daño Crítico / Prob. Crítico", 5: "Daño de Hielo / ATQ%", 6: "ATQ%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "ATQ", "Penetración"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Marcato Desire", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_15.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "Hormone Punk", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitHormonePunk.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Daño Crítico / Prob. Crítico", 5: "Daño de Hielo / ATQ%", 6: "ATQ%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "ATQ", "Penetración"]
+        },
+        equipos: [
+            {
+                nombre: "Doble aturdidor",
+                miembros: [
+                    { id: "Hugo", rol: "Atacante" },
+                    { id: "Lighter", rol: "Aturdidor" },
+                    { id: "Lycaon", rol: "Aturdidor" }
+                ],
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
+            },
+            {
+                nombre: "Ráfaga de definitivas",
+                miembros: [
+                    { id: "Hugo", rol: "Atacante" },
+                    { id: "Dialyn", rol: "Aturdidor" },
+                    { id: "Lycaon", rol: "Aturdidor" }
+                ],
+                bangboo: { nombre: "Sharkboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole07.png" }
+            }
+        ]
+    },
+
+    "Vivian": {
+        buildPremium: {
+            wengine: { nombre: "Flight of Fancy", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1331.png" },
+            altWengines: [
+                { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" }
+            ],
+            discSet: [
+                { nombre: "Phaethon's Melody", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSavior.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
+            ],
+            mainStats: { 4: "Competencia de Anomalía", 5: "Daño Etéreo / Ratio de Penetración / ATQ%", 6: "Maestría de Anomalía" },
+            substats: ["Competencia de Anomalía", "ATQ%", "Penetración", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "Phaethon's Melody", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSavior.png" },
+                { nombre: "Chaos Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosJazz.png" }
+            ],
+            mainStats: { 4: "Competencia de Anomalía", 5: "Daño Etéreo / Ratio de Penetración / ATQ%", 6: "Maestría de Anomalía" },
+            substats: ["Competencia de Anomalía", "ATQ%", "Penetración", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Desorden",
+                miembros: [
+                    { id: "Alice Thymefield", rol: "Anomalo" },
+                    { id: "Vivian", rol: "Anomalo" },
+                    { id: "Ukinami Yuzuha", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Miss Esme", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole37.png" }
+            },
+            {
+                nombre: "Florecer de Hielo",
+                miembros: [
+                    { id: "Promeia", rol: "Anomalo" },
+                    { id: "Vivian", rol: "Anomalo" },
+                    { id: "Ukinami Yuzuha", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Robin", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole31.png" }
+            }
+        ]
+    },
+
+    "Seed": {
+        buildPremium: {
+            wengine: { nombre: "Cordis Germina", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1461.png" },
+            altWengines: [
+                { nombre: "The Brimstone", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1041.png" },
+                { nombre: "Marcato Desire", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_15.png" }
+            ],
+            discSet: [
+                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitDawnsBloom.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Daño Crítico / Prob. Crítico", 5: "Ratio de Penetración / ATQ% / Daño Eléctrico", 6: "ATQ%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Marcato Desire", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_15.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitDawnsBloom.png" },
+                { nombre: "Branch & Blade Song", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitBranch-BladeSong.png" }
+            ],
+            mainStats: { 4: "Daño Crítico / Prob. Crítico", 5: "Ratio de Penetración / ATQ% / Daño Eléctrico", 6: "ATQ%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Doble atacante Eléctrico",
+                miembros: [
+                    { id: "Seed", rol: "Atacante" },
+                    { id: "Cissia", rol: "Atacante" },
+                    { id: "Sunna", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Plugboo", imagen: "https://zzz.gg/_ipx/h_400&q_70/images/BangbooGarageRole19.png" }
+            },
+            {
+                nombre: "Réplicas",
+                miembros: [
+                    { id: "Seed", rol: "Atacante" },
+                    { id: "Orphie y Magus", rol: "Atacante" },
+                    { id: "Trigger", rol: "Aturdidor" }
+                ],
+                bangboo: { nombre: "Mercury", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole38.png" }
+            }
+        ]
+    },
+
+    "Lucia": {
+        buildPremium: {
+            wengine: { nombre: "Dreamlit Hearth", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1451.png" },
+            altWengines: [
+                { nombre: "Weeping Cradle", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1211.png" },
+                { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" }
+            ],
+            discSet: [
+                { nombre: "Moonlight Lullaby", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitMoonlightLullaby.png" },
+                { nombre: "Yunkui Tales", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" }
+            ],
+            mainStats: { 4: "PV%", 5: "PV%", 6: "PV%" },
+            substats: ["PV%", "PV", "Prob. Crítico", "Daño Crítico"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "Moonlight Lullaby", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitMoonlightLullaby.png" },
+                { nombre: "Bunny in Wonderland", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitBunnyinWonderland.png" }
+            ],
+            mainStats: { 4: "PV%", 5: "PV%", 6: "PV%" },
+            substats: ["PV%", "PV", "Prob. Crítico", "Daño Crítico"]
+        },
+        equipos: [
+            {
+                nombre: "Ruptura de Hielo",
+                miembros: [
+                    { id: "Yidhari", rol: "Ruptura" },
+                    { id: "Lycaon", rol: "Aturdidor" },
+                    { id: "Lucia", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Miss Esme", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole37.png" }
+            },
+            {
+                nombre: "Ruptura de Fuego",
+                miembros: [
+                    { id: "Banyue", rol: "Ruptura" },
+                    { id: "Dialyn", rol: "Aturdidor" },
+                    { id: "Lucia", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Birkblick", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole42.png" }
+            }
+        ]
+    },
+
+    "Manato": {
+        buildPremium: {
+            wengine: { nombre: "Grill O'Wisp", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1441.png" },
+            altWengines: [
+                { nombre: "Wrathful Vajra", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1471.png" },
+                { nombre: "Qingming Birdcage", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1371.png" },
+                { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_12.png" }
+            ],
+            discSet: [
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño de Fuego / PV%", 6: "PV%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "PV%", "PV", "ATQ%", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Grill O'Wisp", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1441.png" },
+            altWengines: [
+                { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_12.png" }
+            ],
+            discSet: [
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" },
+                { nombre: "Branch & Blade Song", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitBranch-BladeSong.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño de Fuego / PV%", 6: "PV%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "PV%", "PV", "ATQ%", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Ruptura de Fuego",
+                miembros: [
+                    { id: "Manato", rol: "Ruptura" },
+                    { id: "Dialyn", rol: "Aturdidor" },
+                    { id: "Lucia", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Miss Esme", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole37.png" }
+            },
+            {
+                nombre: "Ruptura accesible",
+                miembros: [
+                    { id: "Manato", rol: "Ruptura" },
+                    { id: "Pan Yinhu", rol: "Defensor" },
+                    { id: "Pulchra", rol: "Aturdidor" }
+                ],
+                bangboo: { nombre: "Excaliboo", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole39.png" }
+            }
+        ]
+    },
+
+    "Yidhari": {
+        buildPremium: {
+            wengine: { nombre: "Kraken's Cradle", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1051.png" },
+            altWengines: [
+                { nombre: "Grill O'Wisp", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1441.png" },
+                { nombre: "Cauldron of Clarity", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_19.png" },
+                { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_12.png" }
+            ],
+            discSet: [
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño de Hielo / PV%", 6: "PV%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "PV%", "ATQ%", "PV"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Grill O'Wisp", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1441.png" },
+            altWengines: [
+                { nombre: "Cauldron of Clarity", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_19.png" },
+                { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_12.png" }
+            ],
+            discSet: [
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" },
+                { nombre: "Branch & Blade Song", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitBranch-BladeSong.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño de Hielo / PV%", 6: "PV%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "PV%", "ATQ%", "PV"]
+        },
+        equipos: [
+            {
+                nombre: "Ruptura de Hielo",
+                miembros: [
+                    { id: "Yidhari", rol: "Ruptura" },
+                    { id: "Lycaon", rol: "Aturdidor" },
+                    { id: "Lucia", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Miss Esme", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole37.png" }
+            },
+            {
+                nombre: "Ráfaga de definitivas",
+                miembros: [
+                    { id: "Yidhari", rol: "Ruptura" },
+                    { id: "Dialyn", rol: "Aturdidor" },
+                    { id: "Lucia", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Miss Esme", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole37.png" }
+            }
+        ]
+    },
+
+    "Banyue": {
+        buildPremium: {
+            wengine: { nombre: "Wrathful Vajra", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1471.png" },
+            altWengines: [
+                { nombre: "Cauldron of Clarity", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_19.png" },
+                { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_12.png" }
+            ],
+            discSet: [
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Daño Crítico / Prob. Crítico", 5: "Daño de Fuego / PV%", 6: "PV%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "PV%", "ATQ%", "PV"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Cauldron of Clarity", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_19.png" },
+            altWengines: [
+                { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_12.png" }
+            ],
+            discSet: [
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" },
+                { nombre: "Branch & Blade Song", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitBranch-BladeSong.png" }
+            ],
+            mainStats: { 4: "Daño Crítico / Prob. Crítico", 5: "Daño de Fuego / PV%", 6: "PV%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "PV%", "ATQ%", "PV"]
+        },
+        equipos: [
+            {
+                nombre: "Ruptura de Fuego",
+                miembros: [
+                    { id: "Banyue", rol: "Ruptura" },
+                    { id: "Dialyn", rol: "Aturdidor" },
+                    { id: "Lucia", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Birkblick", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole42.png" }
+            },
+            {
+                nombre: "Aturdimiento desde fuera",
+                miembros: [
+                    { id: "Banyue", rol: "Ruptura" },
+                    { id: "Ju Fufu", rol: "Aturdidor" },
+                    { id: "Lucia", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Rocketboo", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole15.png" }
+            }
+        ]
+    },
+
+    "Starlight Billy": {
+        buildPremium: {
+            wengine: { nombre: "Starlight Rider Faceplate", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1531.png" },
+            altWengines: [
+                { nombre: "Qingming Birdcage", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1371.png" },
+                { nombre: "Cauldron of Clarity", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_19.png" },
+                { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_12.png" }
+            ],
+            discSet: [
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño Físico / PV%", 6: "PV%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "PV%", "PV", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Cauldron of Clarity", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_19.png" },
+            altWengines: [
+                { nombre: "Puzzle Sphere", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_12.png" }
+            ],
+            discSet: [
+                { nombre: "Yunkui Tales", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" },
+                { nombre: "Branch & Blade Song", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitBranch-BladeSong.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño Físico / PV%", 6: "PV%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "PV%", "PV", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Ruptura Física",
+                miembros: [
+                    { id: "Starlight Billy", rol: "Ruptura" },
+                    { id: "Dialyn", rol: "Aturdidor" },
+                    { id: "Lucia", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Excaliboo", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole39.png" }
+            },
+            {
+                nombre: "Ruptura con apoyo",
+                miembros: [
+                    { id: "Starlight Billy", rol: "Ruptura" },
+                    { id: "Pulchra", rol: "Aturdidor" },
+                    { id: "Pan Yinhu", rol: "Defensor" }
+                ],
+                bangboo: { nombre: "Excaliboo", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole39.png" }
+            }
+        ]
+    },
+
+    "Velina": {
+        buildPremium: {
+            wengine: { nombre: "Joyau Dore", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1561.png" },
+            altWengines: [
+                { nombre: "Flamemaker Shaker", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1171.png" },
+                { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" }
+            ],
+            discSet: [
+                { nombre: "Wuthering Salon", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWutheringSalon.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
+            ],
+            mainStats: { 4: "Competencia de Anomalía", 5: "Daño de Viento / ATQ% / Ratio de Penetración", 6: "Regen. de Energía" },
+            substats: ["Competencia de Anomalía", "ATQ%", "Penetración", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Kaboom the Cannon", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_1151.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "Wuthering Salon", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWutheringSalon.png" },
+                { nombre: "Moonlight Lullaby", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitMoonlightLullaby.png" }
+            ],
+            mainStats: { 4: "Competencia de Anomalía", 5: "Daño de Viento / ATQ% / Ratio de Penetración", 6: "Regen. de Energía" },
+            substats: ["Competencia de Anomalía", "ATQ%", "Penetración", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Triple anomalía",
+                miembros: [
+                    { id: "Aria", rol: "Anomalo" },
+                    { id: "Velina", rol: "Anomalo" },
+                    { id: "Remielle", rol: "Anomalo" }
+                ],
+                bangboo: { nombre: "Ariel", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole48.png" }
+            },
+            {
+                nombre: "Vórtice Físico",
+                miembros: [
+                    { id: "Jane Doe", rol: "Anomalo" },
+                    { id: "Velina", rol: "Anomalo" },
+                    { id: "Ukinami Yuzuha", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            }
+        ]
+    },
+
+    "Norma": {
+        buildPremium: {
+            wengine: { nombre: "Chief Sidekick", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1571.png" },
+            altWengines: [
+                { nombre: "Hellfire Gears", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1101.png" },
+                { nombre: "Steam Oven", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_05.png" }
+            ],
+            discSet: [
+                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitKingoftheSummit.png" },
+                { nombre: "Moonlight Lullaby", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitMoonlightLullaby.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico", 5: "Daño de Fuego / Ratio de Penetración / ATQ%", 6: "Regen. de Energía / Impacto" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Steam Oven", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_05.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitKingoftheSummit.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico", 5: "Daño de Fuego / Ratio de Penetración / ATQ%", 6: "Regen. de Energía / Impacto" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Ráfaga Etérea",
+                miembros: [
+                    { id: "Pyrois", rol: "Atacante" },
+                    { id: "Norma", rol: "Aturdidor" },
+                    { id: "Sunna", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            },
+            {
+                nombre: "Ráfaga de Fuego",
+                miembros: [
+                    { id: "Soldier 11", rol: "Atacante" },
+                    { id: "Norma", rol: "Aturdidor" },
+                    { id: "Sunna", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            }
+        ]
+    },
+
+    "Remielle": {
+        buildPremium: {
+            wengine: { nombre: "Ode of Resurrected Wings", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1581.png" },
+            altWengines: [
+                { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" }
+            ],
+            discSet: [
+                { nombre: "Feathered Fate", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFeatheredFate.png" },
+                { nombre: "Freedom Blues", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" }
+            ],
+            mainStats: { 4: "Competencia de Anomalía / ATQ%", 5: "ATQ%", 6: "ATQ%" },
+            substats: ["ATQ%", "ATQ", "Competencia de Anomalía", "Penetración"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "Feathered Fate", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFeatheredFate.png" },
+                { nombre: "Astral Voice", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitAstralVoice.png" }
+            ],
+            mainStats: { 4: "Competencia de Anomalía / ATQ%", 5: "ATQ%", 6: "ATQ%" },
+            substats: ["ATQ%", "ATQ", "Competencia de Anomalía", "Penetración"]
+        },
+        equipos: [
+            {
+                nombre: "Vórtice Etéreo",
+                miembros: [
+                    { id: "Aria", rol: "Anomalo" },
+                    { id: "Velina", rol: "Anomalo" },
+                    { id: "Remielle", rol: "Anomalo" }
+                ],
+                bangboo: { nombre: "Ariel", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole48.png" }
+            },
+            {
+                nombre: "Vórtice de Fuego",
+                miembros: [
+                    { id: "Burnice", rol: "Anomalo" },
+                    { id: "Velina", rol: "Anomalo" },
+                    { id: "Remielle", rol: "Anomalo" }
+                ],
+                bangboo: { nombre: "Ariel", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole48.png" }
+            }
+        ]
+    },
+
+    "Sigrid": {
+        buildPremium: {
+            wengine: { nombre: "Knight's Extolment", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1591.png" },
+            altWengines: [
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
+            ],
+            discSet: [
+                { nombre: "Hormone Punk", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitHormonePunk.png" },
+                { nombre: "Puffer Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPufferElectro.png" }
+            ],
+            mainStats: { 4: "Daño Crítico / ATQ%", 5: "Ratio de Penetración", 6: "ATQ%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitDawnsBloom.png" },
+                { nombre: "Puffer Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPufferElectro.png" }
+            ],
+            mainStats: { 4: "Daño Crítico / ATQ%", 5: "Ratio de Penetración", 6: "ATQ%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Aturdimiento de Viento",
+                miembros: [
+                    { id: "Sigrid", rol: "Atacante" },
+                    { id: "Roxy", rol: "Aturdidor" },
+                    { id: "Sunna", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            },
+            {
+                nombre: "Ráfaga de cadenas",
+                miembros: [
+                    { id: "Sigrid", rol: "Atacante" },
+                    { id: "Norma", rol: "Aturdidor" },
+                    { id: "Sunna", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            }
+        ]
+    },
+
+    "Claret": {
+        buildPremium: {
+            wengine: { nombre: "Crimson Thirst", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1611.png" },
+            altWengines: [
+                { nombre: "Bloodmarrow Coffer", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_21.png" },
+                { nombre: "Catty Luck", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_17.png" }
+            ],
+            discSet: [
+                { nombre: "Thorned Rose", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThornedRose.png" },
+                { nombre: "Puffer Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitPufferElectro.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico", 5: "Ratio de Penetración", 6: "DEF%" },
+            substats: ["Prob. Crítico", "DEF%", "Daño Crítico", "Penetración", "DEF"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Bloodmarrow Coffer", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_21.png" },
+            altWengines: [
+                { nombre: "Catty Luck", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_17.png" }
+            ],
+            discSet: [
+                { nombre: "Thorned Rose", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitThornedRose.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico", 5: "Ratio de Penetración", 6: "DEF%" },
+            substats: ["Prob. Crítico", "DEF%", "Daño Crítico", "Penetración", "DEF"]
+        },
+        equipos: [
+            {
+                nombre: "Equipo Armero",
+                miembros: [
+                    { id: "Claret", rol: "Atacante" },
+                    { id: "Roxy", rol: "Aturdidor" },
+                    { id: "Rina", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            },
+            {
+                nombre: "Ráfaga de cadenas",
+                miembros: [
+                    { id: "Claret", rol: "Atacante" },
+                    { id: "Norma", rol: "Aturdidor" },
+                    { id: "Rina", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            }
+        ]
+    },
+
+    "Roxy": {
+        buildPremium: {
+            wengine: { nombre: "Crimson Moon Casket", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1621.png" },
+            altWengines: [
+                { nombre: "Steam Oven", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_05.png" },
+                { nombre: "Hellfire Gears", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1101.png" }
+            ],
+            discSet: [
+                { nombre: "Astral Voice", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitAstralVoice.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico", 5: "Ratio de Penetración / Daño de Viento / ATQ%", 6: "Regen. de Energía" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Steam Oven", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_05.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "King of the Summit", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitKingoftheSummit.png" },
+                { nombre: "Moonlight Lullaby", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitMoonlightLullaby.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico", 5: "Ratio de Penetración / Daño de Viento / ATQ%", 6: "Regen. de Energía" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Equipo Armero",
+                miembros: [
+                    { id: "Claret", rol: "Atacante" },
+                    { id: "Roxy", rol: "Aturdidor" },
+                    { id: "Rina", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            },
+            {
+                nombre: "Apoyo Etéreo",
+                miembros: [
+                    { id: "Pyrois", rol: "Atacante" },
+                    { id: "Roxy", rol: "Aturdidor" },
+                    { id: "Nicole", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Booressure", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole17.png" }
+            }
+        ]
+    },
+
+    "Phoenix": {
+        buildPremium: {
+            wengine: { nombre: "Plume of Rebirth", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1641.png" },
+            altWengines: [
+                { nombre: "Angel in the Shell", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1501.png" },
+                { nombre: "Electro-Lip Gloss", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_09.png" },
+                { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" }
+            ],
+            discSet: [
+                { nombre: "Freedom Blues", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitFreedomBlues.png" },
+                { nombre: "Phaethon's Melody", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSavior.png" }
+            ],
+            mainStats: { 4: "Competencia de Anomalía", 5: "Daño de Fuego / Ratio de Penetración / ATQ%", 6: "Maestría de Anomalía" },
+            substats: ["Competencia de Anomalía", "ATQ%", "Penetración", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Electro-Lip Gloss", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_09.png" },
+            altWengines: [
+                { nombre: "Weeping Gemini", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_08.png" }
+            ],
+            discSet: [
+                { nombre: "Chaos Jazz", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitChaosJazz.png" },
+                { nombre: "Phaethon's Melody", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSavior.png" }
+            ],
+            mainStats: { 4: "Competencia de Anomalía", 5: "Daño de Fuego / Ratio de Penetración / ATQ%", 6: "Maestría de Anomalía" },
+            substats: ["Competencia de Anomalía", "ATQ%", "Penetración", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Vórtice y Lumiflux",
+                miembros: [
+                    { id: "Phoenix", rol: "Anomalo" },
+                    { id: "Velina", rol: "Anomalo" },
+                    { id: "Remielle", rol: "Anomalo" }
+                ],
+                bangboo: { nombre: "Ariel", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole48.png" }
+            },
+            {
+                nombre: "Vórtice con apoyo",
+                miembros: [
+                    { id: "Phoenix", rol: "Anomalo" },
+                    { id: "Velina", rol: "Anomalo" },
+                    { id: "Ukinami Yuzuha", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            }
+        ]
+    },
+
+    "Severian": {
+        buildPremium: {
+            wengine: { nombre: "Incarcerating Grip", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1631.png" },
+            altWengines: [
+                { nombre: "Cordis Germina", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1461.png" },
+                { nombre: "Heartstring Nocturne", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1321.png" },
+                { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" }
+            ],
+            discSet: [
+                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitDawnsBloom.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño de Viento / Ratio de Penetración / ATQ%", 6: "ATQ%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Starlight Engine", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_04.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "Dawn's Bloom", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitDawnsBloom.png" },
+                { nombre: "Wuthering Salon", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWutheringSalon.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño de Viento / Ratio de Penetración / ATQ%", 6: "ATQ%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "ATQ%", "Penetración", "ATQ"]
+        },
+        equipos: [
+            {
+                nombre: "Ataque de Viento",
+                miembros: [
+                    { id: "Severian", rol: "Atacante" },
+                    { id: "Roxy", rol: "Aturdidor" },
+                    { id: "Astra Yao", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            },
+            {
+                nombre: "Aturdimiento desde fuera",
+                miembros: [
+                    { id: "Severian", rol: "Atacante" },
+                    { id: "Norma", rol: "Aturdidor" },
+                    { id: "Astra Yao", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Booressure", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole17.png" }
+            }
+        ]
+    },
+
+    "Sunbringer": {
+        buildPremium: {
+            wengine: { nombre: "Dragonfire Mirage", imagen: "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/1a/W-Engine_Dragonfire_Mirage.png" },
+            altWengines: [
+                { nombre: "Crimson Thirst", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1611.png" }
+            ],
+            discSet: [
+                { nombre: "Monument of the Star", piezas: 4, imagen: "https://static.wikia.nocookie.net/zenless-zone-zero/images/0/05/Drive_Disc_Monument_of_the_Star_Icon.png" },
+                { nombre: "Woodpecker Electro", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitWoodpeckerElectro.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño de Fuego / DEF%", 6: "DEF%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "DEF%", "Penetración"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Bloodmarrow Coffer", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_21.png" },
+            altWengines: [
+                { nombre: "Candlelit Scheme", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_22.png" }
+            ],
+            discSet: [
+                { nombre: "Monument of the Star", piezas: 4, imagen: "https://static.wikia.nocookie.net/zenless-zone-zero/images/0/05/Drive_Disc_Monument_of_the_Star_Icon.png" },
+                { nombre: "Soul Rock", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSoulRock.png" }
+            ],
+            mainStats: { 4: "Prob. Crítico / Daño Crítico", 5: "Daño de Fuego / DEF%", 6: "DEF%" },
+            substats: ["Prob. Crítico", "Daño Crítico", "DEF%", "Penetración"]
+        },
+        equipos: [
+            {
+                nombre: "Armero premium",
+                miembros: [
+                    { id: "Sunbringer", rol: "Atacante" },
+                    { id: "Roxy", rol: "Aturdidor" },
+                    { id: "Robin", rol: "Defensor" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            },
+            {
+                nombre: "Armero sin Robin",
+                miembros: [
+                    { id: "Sunbringer", rol: "Atacante" },
+                    { id: "Norma", rol: "Aturdidor" },
+                    { id: "Rina", rol: "Auxiliar" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            }
+        ]
+    },
+
+    "Robin": {
+        buildPremium: {
+            wengine: { nombre: "Iridescent Starsong", imagen: "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/44/W-Engine_Iridescent_Starsong_Icon.png" },
+            altWengines: [
+                { nombre: "Half-Sugar Bunny", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_S_1341.png" }
+            ],
+            discSet: [
+                { nombre: "Bunny in Wonderland", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitBunnyinWonderland.png" },
+                { nombre: "Yunkui Tales", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitYunkuiTales.png" }
+            ],
+            mainStats: { 4: "PV% / Prob. Crítico", 5: "PV% / Daño Etéreo", 6: "PV% / Regen. de Energía" },
+            substats: ["PV%", "PV", "Prob. Crítico", "Daño Crítico"]
+        },
+        buildF2P: {
+            wengine: { nombre: "Original Transmorpher", imagen: "https://zzz.gg/_ipx/q_70&s_200x200/images/Weapon_A_Common_07.png" },
+            altWengines: [],
+            discSet: [
+                { nombre: "Bunny in Wonderland", piezas: 4, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitBunnyinWonderland.png" },
+                { nombre: "Swing Jazz", piezas: 2, imagen: "https://zzz.gg/_ipx/q_70&s_80x80/images/SuitSwingJazz.png" }
+            ],
+            mainStats: { 4: "PV% / Prob. Crítico", 5: "PV% / Daño Etéreo", 6: "PV% / Regen. de Energía" },
+            substats: ["PV%", "PV", "Prob. Crítico", "Daño Crítico"]
+        },
+        equipos: [
+            {
+                nombre: "Armero premium",
+                miembros: [
+                    { id: "Sunbringer", rol: "Atacante" },
+                    { id: "Roxy", rol: "Aturdidor" },
+                    { id: "Robin", rol: "Defensor" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
+            },
+            {
+                nombre: "Armero de Claret",
+                miembros: [
+                    { id: "Claret", rol: "Atacante" },
+                    { id: "Roxy", rol: "Aturdidor" },
+                    { id: "Robin", rol: "Defensor" }
+                ],
+                bangboo: { nombre: "Ultra Jake", imagen: "https://zzz.gg/_ipx/h_112&q_70/images/BangbooGarageRole47.png" }
             }
         ]
     }
